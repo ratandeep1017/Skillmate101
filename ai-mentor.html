@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Mentor – SkillMate</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg" id="mainNav">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">Skill<span>Mate</span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav mx-auto gap-1">
+        <li><a class="nav-link" href="index.html">Home</a></li>
+        <li><a class="nav-link" href="browse.html">Browse Services</a></li>
+        <li><a class="nav-link" href="collab.html">Collab</a></li>
+        <li><a class="nav-link active" href="ai-mentor.html">AI Mentor</a></li>
+      </ul>
+      <div class="d-flex gap-2"><a href="login.html" class="btn-outline-custom btn-sm-custom">Log In</a><a href="login.html?tab=register" class="btn-primary-custom btn-sm-custom">Join Free</a></div>
+    </div>
+  </div>
+</nav>
+
+<div class="page-header" style="text-align:center;">
+  <div class="container">
+    <div class="hero-eyebrow" style="margin:0 auto 1rem;display:inline-flex;">
+      <i class="fas fa-robot"></i> Powered by GPT / Claude / Gemini API
+    </div>
+    <h1 class="title-lg">Your Personal <span class="gradient-text">AI Mentor</span></h1>
+    <p style="color:var(--text-muted);max-width:520px;margin:0.75rem auto 0;">Get help writing service proposals, pricing your skills, understanding platform policies, and resolving technical doubts — all powered by AI.</p>
+  </div>
+</div>
+
+<div class="container section-sm">
+  <div class="row g-4">
+    <!-- QUICK ACTIONS -->
+    <div class="col-lg-4">
+      <h5 style="font-family:'Syne',sans-serif;font-weight:700;margin-bottom:1rem;">Quick Prompts</h5>
+      <div class="d-flex flex-column gap-2 mb-4">
+        <button class="btn-outline-custom text-start" style="border-radius:var(--radius-sm);" onclick="sendQuick('Help me write a service proposal for my logo design service')">
+          ✍️ Write a Service Proposal
+        </button>
+        <button class="btn-outline-custom text-start" style="border-radius:var(--radius-sm);" onclick="sendQuick('What is fair pricing for web development in India as a student?')">
+          💰 Suggest Fair Pricing
+        </button>
+        <button class="btn-outline-custom text-start" style="border-radius:var(--radius-sm);" onclick="sendQuick('How does the Collab feature work on SkillMate?')">
+          🤝 Explain Collab Feature
+        </button>
+        <button class="btn-outline-custom text-start" style="border-radius:var(--radius-sm);" onclick="sendQuick('How do I set up my UPI payment on SkillMate?')">
+          📱 Setup UPI Payments
+        </button>
+        <button class="btn-outline-custom text-start" style="border-radius:var(--radius-sm);" onclick="sendQuick('How do I handle a difficult client on SkillMate?')">
+          🛡️ Handle Difficult Clients
+        </button>
+        <button class="btn-outline-custom text-start" style="border-radius:var(--radius-sm);" onclick="sendQuick('Tips to get my first order on SkillMate quickly')">
+          🚀 Get Your First Order
+        </button>
+      </div>
+
+      <div class="sidebar-card">
+        <h6 style="font-family:'Syne',sans-serif;font-weight:700;margin-bottom:0.75rem;">What can I help with?</h6>
+        <div class="d-flex flex-column gap-2" style="font-size:0.84rem;color:var(--text-muted);">
+          <div><i class="fas fa-pen" style="color:var(--accent);width:20px;"></i> Writing proposals & descriptions</div>
+          <div><i class="fas fa-rupee-sign" style="color:var(--accent-4);width:20px;"></i> Pricing strategy for services</div>
+          <div><i class="fas fa-book" style="color:var(--accent-3);width:20px;"></i> Platform policy questions</div>
+          <div><i class="fas fa-code" style="color:var(--accent-2);width:20px;"></i> Technical project doubts</div>
+          <div><i class="fas fa-star" style="color:var(--accent-3);width:20px;"></i> Getting more reviews</div>
+          <div><i class="fas fa-handshake" style="color:var(--accent);width:20px;"></i> Collab project tips</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CHAT INTERFACE -->
+    <div class="col-lg-8">
+      <div class="ai-chat-box">
+        <div class="ai-chat-header">
+          <div style="width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,0.2);display:flex;align-items:center;justify-content:center;font-size:1.2rem;">🤖</div>
+          <div>
+            <div style="font-family:'Syne',sans-serif;font-weight:700;color:#fff;">SkillMate AI Mentor</div>
+            <div style="font-size:0.78rem;opacity:0.8;color:#fff;">Powered by GPT-4 / Claude · Always online</div>
+          </div>
+          <div style="margin-left:auto;display:flex;align-items:center;gap:0.4rem;font-size:0.78rem;color:rgba(255,255,255,0.8);">
+            <div style="width:8px;height:8px;border-radius:50%;background:#6bcb77;"></div> Online
+          </div>
+        </div>
+
+        <div class="ai-messages" id="aiMessages">
+          <div class="ai-msg bot">
+            👋 Hi there! I'm your SkillMate AI Mentor. I'm here to help you succeed on the platform!<br><br>
+            I can help you <strong>write professional proposals</strong>, <strong>suggest fair pricing</strong>, explain how features work, or answer any doubts. What would you like to know?
+          </div>
+        </div>
+
+        <div class="ai-input-wrap">
+          <form id="aiChatForm" style="display:flex;gap:0.75rem;flex:1;">
+            <input type="text" id="aiInput" class="form-control form-dark flex-grow-1" placeholder="Ask me anything about SkillMate or freelancing..." style="flex:1;">
+            <button type="submit" class="btn-primary-custom" style="border:none;padding:0.6rem 1.25rem;">
+              <i class="fas fa-paper-plane"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+
+      <!-- Proposal Generator -->
+      <div class="card-dark p-4 mt-4">
+        <h5 style="font-family:'Syne',sans-serif;font-weight:700;margin-bottom:0.5rem;"><i class="fas fa-magic" style="color:var(--accent);"></i> Proposal Generator</h5>
+        <p style="color:var(--text-muted);font-size:0.88rem;margin-bottom:1.25rem;">Fill in the details below and AI will write a professional service proposal for you.</p>
+        <form data-validate data-success-msg="Proposal generated! Check above 👆">
+          <div class="row g-3">
+            <div class="col-md-6">
+              <label class="form-label">Your Skill / Service</label>
+              <input type="text" class="form-control form-dark" placeholder="e.g. Logo Design, Web Dev..." required id="propSkill">
+            </div>
+            <div class="col-md-6">
+              <label class="form-label">Years of Experience</label>
+              <select class="form-select form-dark" required id="propExp">
+                <option value="">Select...</option>
+                <option>Beginner (less than 1 year)</option>
+                <option>Intermediate (1–2 years)</option>
+                <option>Advanced (3+ years)</option>
+              </select>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label">Your College</label>
+              <input type="text" class="form-control form-dark" placeholder="e.g. GL Bajaj, AKTU..." required id="propCollege">
+            </div>
+            <div class="col-md-6">
+              <label class="form-label">Target Price</label>
+              <input type="text" class="form-control form-dark" placeholder="e.g. ₹500–₹1,500" required id="propPrice">
+            </div>
+            <div class="col-12">
+              <label class="form-label">Unique Selling Points (what makes you different?)</label>
+              <textarea class="form-control form-dark" rows="2" placeholder="e.g. Fast delivery, 3 free revisions, worked with 20+ clients..." id="propUSP"></textarea>
+            </div>
+            <div class="col-12">
+              <button type="button" class="btn-primary-custom" onclick="generateProposal()" style="border:none;">
+                <i class="fas fa-robot"></i> Generate Proposal with AI
+              </button>
+            </div>
+          </div>
+        </form>
+        <div id="proposalOutput" style="display:none;margin-top:1.25rem;background:var(--surface-3);border:1px solid var(--border);border-radius:var(--radius-sm);padding:1.25rem;font-size:0.88rem;line-height:1.8;color:var(--text-muted);position:relative;">
+          <button onclick="copyProposal()" style="position:absolute;top:0.75rem;right:0.75rem;background:none;border:1px solid var(--border);color:var(--text-muted);border-radius:6px;padding:0.3rem 0.75rem;font-size:0.76rem;cursor:pointer;">
+            <i class="fas fa-copy"></i> Copy
+          </button>
+          <div id="proposalText"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="container text-center" style="color:var(--text-dim);font-size:0.84rem;">
+    <a href="index.html" style="font-family:'Syne',sans-serif;font-weight:800;font-size:1.2rem;color:var(--text);text-decoration:none;">Skill<span style="color:var(--accent);">Mate</span></a>
+    <div class="mt-2">© 2025 SkillMate · Made for Indian Students</div>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+<script>
+function sendQuick(text) {
+  document.getElementById('aiInput').value = text;
+  document.getElementById('aiChatForm').dispatchEvent(new Event('submit'));
+}
+
+function generateProposal() {
+  const skill = document.getElementById('propSkill').value;
+  const exp = document.getElementById('propExp').value;
+  const college = document.getElementById('propCollege').value;
+  const price = document.getElementById('propPrice').value;
+  const usp = document.getElementById('propUSP').value;
+
+  if (!skill || !exp || !college) {
+    showToast('Please fill in all required fields!', 'error');
+    return;
+  }
+
+  const out = document.getElementById('proposalOutput');
+  const txt = document.getElementById('proposalText');
+  out.style.display = 'block';
+  txt.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Generating your proposal...';
+
+  setTimeout(() => {
+    txt.innerHTML = `<strong>Hi! 👋</strong><br><br>
+I'm a ${exp} specializing in <strong>${skill}</strong>, currently pursuing my degree at <strong>${college}</strong>.<br><br>
+I've reviewed your requirements and I'm confident I can deliver exactly what you're looking for. ${usp ? `What sets me apart: <em>${usp}</em>` : 'I bring strong technical skills, fast communication, and genuine passion for quality work.'}<br><br>
+Here's my approach:<br>
+• I'll start by understanding your exact requirements through a quick brief<br>
+• Deliver a first draft within the agreed timeline<br>
+• Provide ${skill.toLowerCase().includes('logo') || skill.toLowerCase().includes('design') ? '3 free revisions' : 'revisions until you are satisfied'}<br>
+• Final delivery in all required formats<br><br>
+My pricing starts at <strong>${price || '₹499'}</strong>, which is competitive for the quality and turnaround I offer.<br><br>
+I'd love to connect and discuss your project further. Please feel free to message me!<br><br>
+<em>— Generated by SkillMate AI Mentor</em>`;
+    showToast('Proposal generated! You can copy and edit it.');
+  }, 1500);
+}
+
+function copyProposal() {
+  const text = document.getElementById('proposalText').innerText;
+  navigator.clipboard.writeText(text).then(() => showToast('Proposal copied to clipboard!'));
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Collab Feature – SkillMate</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg" id="mainNav">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">Skill<span>Mate</span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav mx-auto gap-1">
+        <li><a class="nav-link" href="index.html">Home</a></li>
+        <li><a class="nav-link" href="browse.html">Browse Services</a></li>
+        <li><a class="nav-link active" href="collab.html">Collab</a></li>
+        <li><a class="nav-link" href="ai-mentor.html">AI Mentor</a></li>
+      </ul>
+      <div class="d-flex gap-2"><a href="login.html" class="btn-outline-custom btn-sm-custom">Log In</a><a href="login.html?tab=register" class="btn-primary-custom btn-sm-custom">Join Free</a></div>
+    </div>
+  </div>
+</nav>
+
+<div class="page-header text-center">
+  <div class="container">
+    <div class="hero-eyebrow" style="margin:0 auto 1rem;display:inline-flex;">🤝 Student Collaboration Network</div>
+    <h1 class="title-lg">Find Your <span class="gradient-text">Dream Team</span></h1>
+    <p style="color:var(--text-muted);max-width:540px;margin:0.75rem auto 1.5rem;">Connect with students who have complementary skills. Build bigger projects together, split earnings fairly, and grow your combined portfolio.</p>
+    <div class="search-wrap" style="max-width:480px;margin:0 auto;">
+      <i class="fas fa-search search-icon"></i>
+      <input type="text" class="form-control form-dark" placeholder='Search by skill: "React", "Video Editor", "Music Producer"...'>
+    </div>
+  </div>
+</div>
+
+<!-- SKILL FILTER PILLS -->
+<div style="background:var(--surface);border-bottom:1px solid var(--border);padding:1rem 0;overflow-x:auto;">
+  <div class="container">
+    <div class="d-flex gap-2" style="flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;">
+      <a class="cat-pill active" href="#">All Skills</a>
+      <a class="cat-pill" href="#">💻 Coding</a>
+      <a class="cat-pill" href="#">🎨 Design</a>
+      <a class="cat-pill" href="#">🎬 Video</a>
+      <a class="cat-pill" href="#">🎵 Music</a>
+      <a class="cat-pill" href="#">✍️ Writing</a>
+      <a class="cat-pill" href="#">📊 Marketing</a>
+      <a class="cat-pill" href="#">📱 App Dev</a>
+    </div>
+  </div>
+</div>
+
+<div class="container section-sm">
+  <!-- HOW COLLAB WORKS -->
+  <div class="row g-4 mb-5">
+    <div class="col-md-4 fade-up">
+      <div class="collab-card text-center">
+        <div style="font-size:2.5rem;margin-bottom:1rem;">🔍</div>
+        <h6 style="font-family:'Syne',sans-serif;font-weight:700;margin-bottom:0.5rem;">Discover Talent</h6>
+        <p style="color:var(--text-muted);font-size:0.88rem;margin:0;">Browse verified student profiles and find people whose skills complement yours.</p>
+      </div>
+    </div>
+    <div class="col-md-4 fade-up">
+      <div class="collab-card text-center">
+        <div style="font-size:2.5rem;margin-bottom:1rem;">🤝</div>
+        <h6 style="font-family:'Syne',sans-serif;font-weight:700;margin-bottom:0.5rem;">Send Collab Request</h6>
+        <p style="color:var(--text-muted);font-size:0.88rem;margin:0;">Click Collab on any profile to send a partnership request with your project idea.</p>
+      </div>
+    </div>
+    <div class="col-md-4 fade-up">
+      <div class="collab-card text-center">
+        <div style="font-size:2.5rem;margin-bottom:1rem;">💰</div>
+        <h6 style="font-family:'Syne',sans-serif;font-weight:700;margin-bottom:0.5rem;">Split Earnings Fairly</h6>
+        <p style="color:var(--text-muted);font-size:0.88rem;margin:0;">Agree on a split percentage upfront. SkillMate handles the payment distribution automatically.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- STUDENT PROFILES -->
+  <div class="d-flex justify-content-between align-items-center mb-4 flex-wrap gap-3">
+    <h4 style="font-family:'Syne',sans-serif;font-weight:700;">Looking for Collaborators <span style="color:var(--text-muted);font-weight:400;font-size:1rem;">(248 students available)</span></h4>
+    <select class="form-select form-dark" style="width:auto;">
+      <option>Sort: Best Match</option>
+      <option>Sort: Recently Active</option>
+      <option>Sort: Most Reviews</option>
+    </select>
+  </div>
+
+  <div class="row g-4">
+    <!-- Profile cards -->
+    <div class="col-md-6 col-lg-4 fade-up">
+      <div class="card-dark p-4">
+        <div class="d-flex align-items-start gap-3 mb-3">
+          <div class="profile-avatar-wrap">
+            <div class="avatar-md avatar-placeholder" style="font-size:1.5rem;">💻</div>
+            <div class="online-dot"></div>
+          </div>
+          <div class="flex-grow-1">
+            <div style="font-family:'Syne',sans-serif;font-weight:700;">Arjun Verma</div>
+            <div style="font-size:0.78rem;color:var(--text-muted);">B.Tech CSE · AKTU</div>
+            <div class="rating mt-1"><i class="fas fa-star"></i> 5.0 <span style="color:var(--text-dim)">(14)</span></div>
+          </div>
+          <span class="badge-custom badge-green" style="font-size:0.7rem;">Open</span>
+        </div>
+        <div class="d-flex flex-wrap gap-1 mb-3">
+          <span class="badge-custom badge-accent" style="font-size:0.74rem;">React</span>
+          <span class="badge-custom badge-accent" style="font-size:0.74rem;">PHP</span>
+          <span class="badge-custom badge-accent" style="font-size:0.74rem;">MySQL</span>
+          <span class="badge-custom badge-yellow" style="font-size:0.74rem;">Node.js</span>
+        </div>
+        <p style="font-size:0.84rem;color:var(--text-muted);margin-bottom:1rem;line-height:1.6;">Full-stack developer looking to collab with designers for complete web projects. Can handle backend and frontend both.</p>
+        <div style="font-size:0.78rem;color:var(--text-muted);margin-bottom:1rem;"><i class="fas fa-handshake" style="color:var(--accent);"></i> Looking for: UI/UX Designer, Content Writer</div>
+        <div class="d-flex gap-2">
+          <button class="btn-primary-custom btn-sm-custom flex-1 justify-content-center" style="border:none;flex:1;" onclick="showToast('Collab request sent to Arjun!')">🤝 Collab</button>
+          <button class="btn-outline-custom btn-sm-custom" onclick="showToast('Message sent!')"><i class="fas fa-comment"></i></button>
+          <a href="profile.html" class="btn-outline-custom btn-sm-custom"><i class="fas fa-user"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-6 col-lg-4 fade-up">
+      <div class="card-dark p-4">
+        <div class="d-flex align-items-start gap-3 mb-3">
+          <div class="profile-avatar-wrap">
+            <div class="avatar-md avatar-placeholder" style="font-size:1.5rem;background:linear-gradient(135deg,#ff6b6b,#ffd93d);">🎬</div>
+            <div class="online-dot" style="background:var(--accent-3);"></div>
+          </div>
+          <div class="flex-grow-1">
+            <div style="font-family:'Syne',sans-serif;font-weight:700;">Riya Mehta</div>
+            <div style="font-size:0.78rem;color:var(--text-muted);">BCA · Sharda Univ.</div>
+            <div class="rating mt-1"><i class="fas fa-star"></i> 4.8 <span style="color:var(--text-dim)">(41)</span></div>
+          </div>
+          <span class="badge-custom badge-yellow" style="font-size:0.7rem;">Available</span>
+        </div>
+        <div class="d-flex flex-wrap gap-1 mb-3">
+          <span class="badge-custom badge-red" style="font-size:0.74rem;">Premiere Pro</span>
+          <span class="badge-custom badge-red" style="font-size:0.74rem;">After Effects</span>
+          <span class="badge-custom badge-yellow" style="font-size:0.74rem;">DaVinci</span>
+        </div>
+        <p style="font-size:0.84rem;color:var(--text-muted);margin-bottom:1rem;line-height:1.6;">Video editor with 2 years experience. Specialise in social media content, corporate videos, and motion graphics.</p>
+        <div style="font-size:0.78rem;color:var(--text-muted);margin-bottom:1rem;"><i class="fas fa-handshake" style="color:var(--accent);"></i> Looking for: Script Writer, Voiceover Artist</div>
+        <div class="d-flex gap-2">
+          <button class="btn-primary-custom btn-sm-custom flex-1 justify-content-center" style="border:none;flex:1;" onclick="showToast('Collab request sent to Riya!')">🤝 Collab</button>
+          <button class="btn-outline-custom btn-sm-custom" onclick="showToast('Message sent!')"><i class="fas fa-comment"></i></button>
+          <a href="profile.html" class="btn-outline-custom btn-sm-custom"><i class="fas fa-user"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-6 col-lg-4 fade-up">
+      <div class="card-dark p-4">
+        <div class="d-flex align-items-start gap-3 mb-3">
+          <div class="profile-avatar-wrap">
+            <div class="avatar-md avatar-placeholder" style="font-size:1.5rem;background:linear-gradient(135deg,#6bcb77,#6c63ff);">🎵</div>
+          </div>
+          <div class="flex-grow-1">
+            <div style="font-family:'Syne',sans-serif;font-weight:700;">Dev Kapoor</div>
+            <div style="font-size:0.78rem;color:var(--text-muted);">B.A. Music · Delhi Univ.</div>
+            <div class="rating mt-1"><i class="fas fa-star"></i> 4.8 <span style="color:var(--text-dim)">(19)</span></div>
+          </div>
+          <span class="badge-custom badge-green" style="font-size:0.7rem;">Open</span>
+        </div>
+        <div class="d-flex flex-wrap gap-1 mb-3">
+          <span class="badge-custom badge-accent" style="font-size:0.74rem;">FL Studio</span>
+          <span class="badge-custom badge-accent" style="font-size:0.74rem;">Logic Pro</span>
+          <span class="badge-custom badge-yellow" style="font-size:0.74rem;">Mixing</span>
+        </div>
+        <p style="font-size:0.84rem;color:var(--text-muted);margin-bottom:1rem;line-height:1.6;">Music producer and composer. I create background scores, jingles, and custom music for YouTube, podcasts, and ads.</p>
+        <div style="font-size:0.78rem;color:var(--text-muted);margin-bottom:1rem;"><i class="fas fa-handshake" style="color:var(--accent);"></i> Looking for: Video Editor, Content Creator</div>
+        <div class="d-flex gap-2">
+          <button class="btn-primary-custom btn-sm-custom flex-1 justify-content-center" style="border:none;flex:1;" onclick="showToast('Collab request sent to Dev!')">🤝 Collab</button>
+          <button class="btn-outline-custom btn-sm-custom" onclick="showToast('Message sent!')"><i class="fas fa-comment"></i></button>
+          <a href="profile.html" class="btn-outline-custom btn-sm-custom"><i class="fas fa-user"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-6 col-lg-4 fade-up">
+      <div class="card-dark p-4">
+        <div class="d-flex align-items-start gap-3 mb-3">
+          <div class="avatar-md avatar-placeholder" style="font-size:1.5rem;background:linear-gradient(135deg,#6c63ff,#ff6b6b);">🎨</div>
+          <div class="flex-grow-1">
+            <div style="font-family:'Syne',sans-serif;font-weight:700;">Pooja Sehgal</div>
+            <div style="font-size:0.78rem;color:var(--text-muted);">MCA · GL Bajaj</div>
+            <div class="rating mt-1"><i class="fas fa-star"></i> 5.0 <span style="color:var(--text-dim)">(8)</span></div>
+          </div>
+          <span class="badge-custom badge-green" style="font-size:0.7rem;">Open</span>
+        </div>
+        <div class="d-flex flex-wrap gap-1 mb-3">
+          <span class="badge-custom badge-accent" style="font-size:0.74rem;">Figma</span>
+          <span class="badge-custom badge-accent" style="font-size:0.74rem;">UI/UX</span>
+          <span class="badge-custom badge-yellow" style="font-size:0.74rem;">Prototyping</span>
+        </div>
+        <p style="font-size:0.84rem;color:var(--text-muted);margin-bottom:1rem;line-height:1.6;">UI/UX designer specialised in mobile and web app interfaces. Figma expert with clean, modern design sensibility.</p>
+        <div style="font-size:0.78rem;color:var(--text-muted);margin-bottom:1rem;"><i class="fas fa-handshake" style="color:var(--accent);"></i> Looking for: Developer (Frontend)</div>
+        <div class="d-flex gap-2">
+          <button class="btn-primary-custom btn-sm-custom flex-1 justify-content-center" style="border:none;flex:1;" onclick="showToast('Collab request sent to Pooja!')">🤝 Collab</button>
+          <button class="btn-outline-custom btn-sm-custom" onclick="showToast('Message sent!')"><i class="fas fa-comment"></i></button>
+          <a href="profile.html" class="btn-outline-custom btn-sm-custom"><i class="fas fa-user"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-6 col-lg-4 fade-up">
+      <div class="card-dark p-4">
+        <div class="d-flex align-items-start gap-3 mb-3">
+          <div class="avatar-md avatar-placeholder" style="font-size:1.5rem;background:linear-gradient(135deg,#ffd93d,#ff6b6b);">✍️</div>
+          <div class="flex-grow-1">
+            <div style="font-family:'Syne',sans-serif;font-weight:700;">Neha Gupta</div>
+            <div style="font-size:0.78rem;color:var(--text-muted);">BA Journalism · Bennett</div>
+            <div class="rating mt-1"><i class="fas fa-star"></i> 4.7 <span style="color:var(--text-dim)">(33)</span></div>
+          </div>
+          <span class="badge-custom badge-yellow" style="font-size:0.7rem;">Available</span>
+        </div>
+        <div class="d-flex flex-wrap gap-1 mb-3">
+          <span class="badge-custom badge-yellow" style="font-size:0.74rem;">SEO Writing</span>
+          <span class="badge-custom badge-yellow" style="font-size:0.74rem;">Copywriting</span>
+          <span class="badge-custom badge-yellow" style="font-size:0.74rem;">Social Media</span>
+        </div>
+        <p style="font-size:0.84rem;color:var(--text-muted);margin-bottom:1rem;line-height:1.6;">Content writer with expertise in SEO articles, product descriptions, and social media copy in English and Hindi.</p>
+        <div style="font-size:0.78rem;color:var(--text-muted);margin-bottom:1rem;"><i class="fas fa-handshake" style="color:var(--accent);"></i> Looking for: Video Editor, Designer</div>
+        <div class="d-flex gap-2">
+          <button class="btn-primary-custom btn-sm-custom flex-1 justify-content-center" style="border:none;flex:1;" onclick="showToast('Collab request sent to Neha!')">🤝 Collab</button>
+          <button class="btn-outline-custom btn-sm-custom" onclick="showToast('Message sent!')"><i class="fas fa-comment"></i></button>
+          <a href="profile.html" class="btn-outline-custom btn-sm-custom"><i class="fas fa-user"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- POST A COLLAB REQUEST -->
+    <div class="col-md-6 col-lg-4 fade-up">
+      <div style="background:linear-gradient(135deg,rgba(108,99,255,0.1),rgba(255,107,107,0.08));border:2px dashed rgba(108,99,255,0.3);border-radius:var(--radius);padding:2rem;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;min-height:300px;cursor:pointer;" onclick="showToast('Sign in to post a collab request!')">
+        <div style="font-size:2.5rem;margin-bottom:1rem;">➕</div>
+        <h6 style="font-family:'Syne',sans-serif;font-weight:700;margin-bottom:0.5rem;">Post Your Collab Request</h6>
+        <p style="color:var(--text-muted);font-size:0.84rem;">Tell others what you're working on and what skills you need. Sign in to post.</p>
+        <button class="btn-primary-custom btn-sm-custom mt-2" style="border:none;" onclick="window.location='login.html'">
+          <i class="fas fa-plus"></i> Post Request
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="container text-center" style="color:var(--text-dim);font-size:0.84rem;">
+    <a href="index.html" style="font-family:'Syne',sans-serif;font-weight:800;font-size:1.2rem;color:var(--text);text-decoration:none;">Skill<span style="color:var(--accent);">Mate</span></a>
+    <div class="mt-2">© 2025 SkillMate · Made for Indian Students</div>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

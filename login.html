@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login / Register – SkillMate</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="orb orb-1" style="position:fixed;"></div>
+<div class="orb orb-2" style="position:fixed;"></div>
+
+<div class="auth-page">
+
+  <!-- Left Panel -->
+  <div class="d-none d-lg-flex flex-column justify-content-between" style="width:420px;padding:3rem;height:100vh;position:fixed;left:0;top:0;background:linear-gradient(160deg,var(--surface),var(--ink-light));border-right:1px solid var(--border);">
+    <a href="index.html" style="font-family:'Syne',sans-serif;font-weight:800;font-size:1.5rem;color:var(--text);text-decoration:none;">Skill<span style="color:var(--accent);">Mate</span></a>
+    <div>
+      <h2 style="font-family:'Syne',sans-serif;font-size:2.5rem;font-weight:800;line-height:1.2;margin-bottom:1.5rem;">
+        Your Skills<br>
+        <span class="gradient-text">Pay Your Bills</span>
+      </h2>
+      <div class="d-flex flex-column gap-3">
+        <div class="d-flex align-items-center gap-3" style="font-size:0.88rem;color:var(--text-muted);">
+          <div style="width:36px;height:36px;border-radius:10px;background:rgba(108,99,255,0.15);display:flex;align-items:center;justify-content:center;flex-shrink:0;color:var(--accent);"><i class="fas fa-shield-alt"></i></div>
+          College-verified student community only
+        </div>
+        <div class="d-flex align-items-center gap-3" style="font-size:0.88rem;color:var(--text-muted);">
+          <div style="width:36px;height:36px;border-radius:10px;background:rgba(107,203,119,0.15);display:flex;align-items:center;justify-content:center;flex-shrink:0;color:var(--accent-4);"><i class="fas fa-rupee-sign"></i></div>
+          Earn via UPI — only 15% platform fee
+        </div>
+        <div class="d-flex align-items-center gap-3" style="font-size:0.88rem;color:var(--text-muted);">
+          <div style="width:36px;height:36px;border-radius:10px;background:rgba(255,217,61,0.15);display:flex;align-items:center;justify-content:center;flex-shrink:0;color:var(--accent-3);"><i class="fas fa-robot"></i></div>
+          AI Mentor helps write proposals & price right
+        </div>
+        <div class="d-flex align-items-center gap-3" style="font-size:0.88rem;color:var(--text-muted);">
+          <div style="width:36px;height:36px;border-radius:10px;background:rgba(255,107,107,0.15);display:flex;align-items:center;justify-content:center;flex-shrink:0;color:var(--accent-2);"><i class="fas fa-handshake"></i></div>
+          Collab with students across colleges
+        </div>
+      </div>
+    </div>
+    <div style="font-size:0.8rem;color:var(--text-dim);">© 2025 SkillMate · GL Bajaj MCA Project</div>
+  </div>
+
+  <!-- Auth Card -->
+  <div style="margin-left:420px;flex:1;display:flex;align-items:center;justify-content:center;padding:2rem;min-height:100vh;" class="auth-right">
+    <div class="auth-card">
+      <a href="index.html" class="d-lg-none" style="font-family:'Syne',sans-serif;font-weight:800;font-size:1.3rem;color:var(--text);text-decoration:none;display:block;margin-bottom:1.5rem;">Skill<span style="color:var(--accent);">Mate</span></a>
+
+      <!-- Toggle -->
+      <div class="auth-toggle">
+        <button class="auth-toggle-btn active" data-target="loginForm" id="loginToggle">Log In</button>
+        <button class="auth-toggle-btn" data-target="registerForm" id="registerToggle">Join Free</button>
+      </div>
+
+      <!-- LOGIN FORM -->
+      <div id="loginForm" class="auth-form">
+        <h3 style="font-family:'Syne',sans-serif;font-weight:700;margin-bottom:0.5rem;">Welcome back!</h3>
+        <p style="color:var(--text-muted);font-size:0.88rem;margin-bottom:1.5rem;">Log in to your SkillMate account.</p>
+
+        <form data-validate data-success-msg="Logged in successfully!">
+          <div class="mb-3">
+            <label class="form-label">College Email</label>
+            <div style="position:relative;">
+              <i class="fas fa-envelope" style="position:absolute;left:1rem;top:50%;transform:translateY(-50%);color:var(--text-dim);font-size:0.85rem;"></i>
+              <input type="email" class="form-control form-dark" style="padding-left:2.75rem!important;" placeholder="you@college.ac.in" required>
+            </div>
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Password</label>
+            <div style="position:relative;">
+              <i class="fas fa-lock" style="position:absolute;left:1rem;top:50%;transform:translateY(-50%);color:var(--text-dim);font-size:0.85rem;"></i>
+              <input type="password" class="form-control form-dark" id="loginPass" style="padding-left:2.75rem!important;" placeholder="••••••••" required>
+              <button type="button" onclick="togglePass('loginPass','loginEye')" style="background:none;border:none;position:absolute;right:1rem;top:50%;transform:translateY(-50%);color:var(--text-dim);cursor:pointer;"><i class="fas fa-eye" id="loginEye"></i></button>
+            </div>
+          </div>
+          <div class="d-flex justify-content-between align-items-center mb-4">
+            <label style="display:flex;align-items:center;gap:0.5rem;font-size:0.84rem;color:var(--text-muted);cursor:pointer;">
+              <input type="checkbox" style="accent-color:var(--accent);">
+              Remember me
+            </label>
+            <a href="#" style="font-size:0.84rem;color:var(--accent);text-decoration:none;">Forgot password?</a>
+          </div>
+          <button type="submit" class="btn-primary-custom w-100 justify-content-center" style="border:none;">
+            <i class="fas fa-arrow-right"></i> Log In
+          </button>
+        </form>
+
+        <div class="divider-text">or continue with</div>
+        <div class="d-flex gap-2">
+          <button class="btn-outline-custom flex-1 justify-content-center" style="flex:1;" onclick="showToast('Google login coming soon!','info');">
+            <i class="fab fa-google"></i> Google
+          </button>
+          <button class="btn-outline-custom flex-1 justify-content-center" style="flex:1;" onclick="showToast('GitHub login coming soon!','info');">
+            <i class="fab fa-github"></i> GitHub
+          </button>
+        </div>
+      </div>
+
+      <!-- REGISTER FORM -->
+      <div id="registerForm" class="auth-form" style="display:none;">
+        <h3 style="font-family:'Syne',sans-serif;font-weight:700;margin-bottom:0.5rem;">Create your account</h3>
+        <p style="color:var(--text-muted);font-size:0.88rem;margin-bottom:1.5rem;">Join 12,000+ students already earning on SkillMate.</p>
+
+        <form data-validate data-success-msg="Account created! Please verify your email.">
+          <div class="row g-3">
+            <div class="col-6">
+              <label class="form-label">First Name</label>
+              <input type="text" class="form-control form-dark" placeholder="Priya" required>
+            </div>
+            <div class="col-6">
+              <label class="form-label">Last Name</label>
+              <input type="text" class="form-control form-dark" placeholder="Sharma" required>
+            </div>
+          </div>
+          <div class="mb-3 mt-3">
+            <label class="form-label">College / Institutional Email <span style="color:var(--accent-2);">*</span></label>
+            <div style="position:relative;">
+              <i class="fas fa-envelope" style="position:absolute;left:1rem;top:50%;transform:translateY(-50%);color:var(--text-dim);font-size:0.85rem;"></i>
+              <input type="email" class="form-control form-dark" style="padding-left:2.75rem!important;" placeholder="you@glbitm.ac.in" required>
+            </div>
+            <div style="font-size:0.76rem;color:var(--text-dim);margin-top:0.35rem;"><i class="fas fa-info-circle"></i> Must be your institutional email for verification</div>
+          </div>
+          <div class="mb-3">
+            <label class="form-label">College Name</label>
+            <select class="form-select form-dark" required>
+              <option value="" disabled selected>Select your college</option>
+              <option>GL Bajaj Institute of Technology & Management</option>
+              <option>AKTU (Various Colleges)</option>
+              <option>Sharda University</option>
+              <option>Amity University</option>
+              <option>Bennett University</option>
+              <option>Other (will be verified)</option>
+            </select>
+          </div>
+          <div class="mb-3">
+            <label class="form-label">I want to</label>
+            <div class="d-flex gap-2">
+              <label style="flex:1;cursor:pointer;">
+                <input type="radio" name="role" value="sell" style="display:none;" class="role-radio">
+                <div class="role-option-btn" style="border:1px solid var(--border);border-radius:var(--radius-sm);padding:0.75rem;text-align:center;font-size:0.84rem;font-weight:500;transition:var(--transition);">
+                  <div style="font-size:1.25rem;margin-bottom:0.25rem;">💼</div>
+                  Sell Services
+                </div>
+              </label>
+              <label style="flex:1;cursor:pointer;">
+                <input type="radio" name="role" value="buy" style="display:none;" class="role-radio">
+                <div class="role-option-btn" style="border:1px solid var(--border);border-radius:var(--radius-sm);padding:0.75rem;text-align:center;font-size:0.84rem;font-weight:500;transition:var(--transition);">
+                  <div style="font-size:1.25rem;margin-bottom:0.25rem;">🛒</div>
+                  Buy Services
+                </div>
+              </label>
+              <label style="flex:1;cursor:pointer;">
+                <input type="radio" name="role" value="both" style="display:none;" class="role-radio">
+                <div class="role-option-btn" style="border:1px solid var(--border);border-radius:var(--radius-sm);padding:0.75rem;text-align:center;font-size:0.84rem;font-weight:500;transition:var(--transition);">
+                  <div style="font-size:1.25rem;margin-bottom:0.25rem;">✨</div>
+                  Both
+                </div>
+              </label>
+            </div>
+          </div>
+          <div class="mb-4">
+            <label class="form-label">Password</label>
+            <div style="position:relative;">
+              <i class="fas fa-lock" style="position:absolute;left:1rem;top:50%;transform:translateY(-50%);color:var(--text-dim);font-size:0.85rem;"></i>
+              <input type="password" class="form-control form-dark" id="regPass" style="padding-left:2.75rem!important;" placeholder="Min 8 characters" required>
+              <button type="button" onclick="togglePass('regPass','regEye')" style="background:none;border:none;position:absolute;right:1rem;top:50%;transform:translateY(-50%);color:var(--text-dim);cursor:pointer;"><i class="fas fa-eye" id="regEye"></i></button>
+            </div>
+          </div>
+          <label style="display:flex;align-items:flex-start;gap:0.6rem;font-size:0.82rem;color:var(--text-muted);cursor:pointer;margin-bottom:1.25rem;">
+            <input type="checkbox" style="accent-color:var(--accent);margin-top:3px;" required>
+            I agree to the <a href="#" style="color:var(--accent);">Terms of Service</a> and <a href="#" style="color:var(--accent);">Privacy Policy</a>
+          </label>
+          <button type="submit" class="btn-primary-custom w-100 justify-content-center" style="border:none;">
+            <i class="fas fa-user-plus"></i> Create Account
+          </button>
+        </form>
+
+        <div class="divider-text">or</div>
+        <div class="d-flex gap-2">
+          <button class="btn-outline-custom flex-1 justify-content-center" style="flex:1;" onclick="showToast('Google signup coming soon!','info');">
+            <i class="fab fa-google"></i> Google
+          </button>
+          <button class="btn-outline-custom flex-1 justify-content-center" style="flex:1;" onclick="showToast('GitHub signup coming soon!','info');">
+            <i class="fab fa-github"></i> GitHub
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<style>
+  .auth-right { margin-left: 420px; }
+  @media (max-width: 991px) { .auth-right { margin-left: 0; width: 100%; } }
+  .role-radio:checked + .role-option-btn {
+    border-color: var(--accent) !important;
+    background: rgba(108,99,255,0.12);
+    color: var(--accent);
+  }
+</style>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+<script>
+  function togglePass(id, iconId) {
+    const inp = document.getElementById(id);
+    const icon = document.getElementById(iconId);
+    if (inp.type === 'password') {
+      inp.type = 'text';
+      icon.className = 'fas fa-eye-slash';
+    } else {
+      inp.type = 'password';
+      icon.className = 'fas fa-eye';
+    }
+  }
+
+  // Role radio styling
+  document.querySelectorAll('.role-radio').forEach(r => {
+    r.addEventListener('change', () => {
+      document.querySelectorAll('.role-option-btn').forEach(b => {
+        b.style.borderColor = 'var(--border)';
+        b.style.background = '';
+        b.style.color = '';
+      });
+      if (r.checked) {
+        const btn = r.nextElementSibling;
+        btn.style.borderColor = 'var(--accent)';
+        btn.style.background = 'rgba(108,99,255,0.12)';
+        btn.style.color = 'var(--accent)';
+      }
+    });
+  });
+
+  // Check URL param for tab
+  const urlParams = new URLSearchParams(window.location.search);
+  if (urlParams.get('tab') === 'register') {
+    document.getElementById('registerToggle').click();
+  }
+</script>
+</body>
+</html>

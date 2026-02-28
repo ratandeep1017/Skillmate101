@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard – SkillMate</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- DASHBOARD SIDEBAR -->
+<div class="dash-sidebar">
+  <div style="padding:0 1.5rem 1.5rem;">
+    <a href="index.html" style="font-family:'Syne',sans-serif;font-weight:800;font-size:1.3rem;color:var(--text);text-decoration:none;">Skill<span style="color:var(--accent);">Mate</span></a>
+  </div>
+
+  <!-- User Info -->
+  <div style="padding:1rem 1.5rem;border-top:1px solid var(--border);border-bottom:1px solid var(--border);margin-bottom:0.5rem;">
+    <div class="d-flex align-items-center gap-2">
+      <div class="profile-avatar-wrap">
+        <div class="avatar-sm avatar-placeholder" style="font-size:1rem;">P</div>
+        <div class="online-dot" style="width:10px;height:10px;"></div>
+      </div>
+      <div>
+        <div style="font-family:'Syne',sans-serif;font-weight:700;font-size:0.88rem;">Priya Sharma</div>
+        <div style="font-size:0.72rem;color:var(--text-muted);">GL Bajaj · MCA 2nd Year</div>
+      </div>
+    </div>
+  </div>
+
+  <nav style="padding:0.5rem 0;">
+    <a href="dashboard.html" class="dash-nav-item active"><i class="fas fa-th-large fa-fw"></i> Dashboard</a>
+    <a href="dashboard.html#orders" class="dash-nav-item"><i class="fas fa-shopping-bag fa-fw"></i> My Orders</a>
+    <a href="dashboard.html#services" class="dash-nav-item"><i class="fas fa-store fa-fw"></i> My Services</a>
+    <a href="profile.html" class="dash-nav-item"><i class="fas fa-user fa-fw"></i> My Profile</a>
+    <a href="collab.html" class="dash-nav-item"><i class="fas fa-handshake fa-fw"></i> Collab</a>
+    <a href="ai-mentor.html" class="dash-nav-item"><i class="fas fa-robot fa-fw"></i> AI Mentor</a>
+    <div style="height:1px;background:var(--border);margin:0.75rem 1.5rem;"></div>
+    <a href="#" class="dash-nav-item"><i class="fas fa-wallet fa-fw"></i> Earnings & Payments</a>
+    <a href="#" class="dash-nav-item"><i class="fas fa-bell fa-fw"></i> Notifications <span style="margin-left:auto;background:var(--accent-2);color:#fff;border-radius:50px;padding:0.1rem 0.5rem;font-size:0.7rem;">3</span></a>
+    <a href="#" class="dash-nav-item"><i class="fas fa-cog fa-fw"></i> Settings</a>
+    <div style="height:1px;background:var(--border);margin:0.75rem 1.5rem;"></div>
+    <a href="index.html" class="dash-nav-item" style="color:var(--accent-2);"><i class="fas fa-sign-out-alt fa-fw"></i> Log Out</a>
+  </nav>
+</div>
+
+<!-- MAIN CONTENT -->
+<div class="dash-main">
+  <!-- Top bar -->
+  <div class="dash-top">
+    <div class="d-flex align-items-center gap-3">
+      <button id="sidebarToggle" class="btn-outline-custom btn-sm-custom d-lg-none" style="padding:0.4rem 0.75rem;">
+        <i class="fas fa-bars"></i>
+      </button>
+      <div>
+        <div style="font-family:'Syne',sans-serif;font-weight:700;">Good morning, Priya! 👋</div>
+        <div style="font-size:0.78rem;color:var(--text-muted);">Here's what's happening today</div>
+      </div>
+    </div>
+    <div class="d-flex align-items-center gap-3">
+      <button class="btn-outline-custom btn-sm-custom" onclick="showToast('3 new notifications')"><i class="fas fa-bell"></i></button>
+      <a href="dashboard.html#services" class="btn-primary-custom btn-sm-custom" style="border:none;"><i class="fas fa-plus"></i> Add Service</a>
+    </div>
+  </div>
+
+  <div style="padding:2rem;">
+
+    <!-- METRICS -->
+    <div class="row g-3 mb-4">
+      <div class="col-6 col-lg-3">
+        <div class="metric-card">
+          <div style="font-size:1.5rem;margin-bottom:0.5rem;">💰</div>
+          <div class="metric-value" style="color:var(--accent-4);">₹8,420</div>
+          <div class="metric-label">Total Earned</div>
+          <div class="metric-change up"><i class="fas fa-arrow-up"></i> +₹1,200 this month</div>
+        </div>
+      </div>
+      <div class="col-6 col-lg-3">
+        <div class="metric-card">
+          <div style="font-size:1.5rem;margin-bottom:0.5rem;">📦</div>
+          <div class="metric-value" style="color:var(--accent);">27</div>
+          <div class="metric-label">Orders Completed</div>
+          <div class="metric-change up"><i class="fas fa-arrow-up"></i> 3 this week</div>
+        </div>
+      </div>
+      <div class="col-6 col-lg-3">
+        <div class="metric-card">
+          <div style="font-size:1.5rem;margin-bottom:0.5rem;">⭐</div>
+          <div class="metric-value" style="color:var(--accent-3);">4.9</div>
+          <div class="metric-label">Avg. Rating</div>
+          <div class="metric-change up"><i class="fas fa-arrow-up"></i> 27 reviews total</div>
+        </div>
+      </div>
+      <div class="col-6 col-lg-3">
+        <div class="metric-card">
+          <div style="font-size:1.5rem;margin-bottom:0.5rem;">🔔</div>
+          <div class="metric-value" style="color:var(--accent-2);">2</div>
+          <div class="metric-label">Active Orders</div>
+          <div class="metric-change down"><i class="fas fa-clock"></i> 1 due tomorrow</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="row g-4">
+      <!-- LEFT COLUMN -->
+      <div class="col-lg-8">
+
+        <!-- ACTIVE ORDERS -->
+        <div class="card-dark p-4 mb-4">
+          <div class="d-flex justify-content-between align-items-center mb-3">
+            <h5 style="font-family:'Syne',sans-serif;font-weight:700;margin:0;">Active Orders</h5>
+            <a href="#" style="font-size:0.84rem;color:var(--accent);text-decoration:none;">View All</a>
+          </div>
+
+          <!-- Order 1 -->
+          <div style="background:var(--surface-3);border-radius:var(--radius-sm);padding:1rem;margin-bottom:0.75rem;">
+            <div class="d-flex justify-content-between align-items-start mb-2 flex-wrap gap-2">
+              <div>
+                <div style="font-family:'Syne',sans-serif;font-weight:600;font-size:0.92rem;">Logo Design for TechStartup</div>
+                <div style="font-size:0.78rem;color:var(--text-muted);">Buyer: Rahul Gupta · Order #SM-0041</div>
+              </div>
+              <span class="badge-custom badge-yellow">In Progress</span>
+            </div>
+            <div class="d-flex gap-3 flex-wrap" style="font-size:0.8rem;color:var(--text-muted);margin-bottom:0.75rem;">
+              <span><i class="fas fa-rupee-sign" style="color:var(--accent-4);"></i> ₹499</span>
+              <span><i class="fas fa-clock" style="color:var(--accent-3);"></i> Due in 1 day</span>
+              <span><i class="fas fa-redo" style="color:var(--accent);"></i> 1 revision requested</span>
+            </div>
+            <div class="d-flex gap-2">
+              <button class="btn-primary-custom btn-sm-custom" style="border:none;font-size:0.78rem;" onclick="showToast('Delivery submitted!')"><i class="fas fa-upload"></i> Deliver</button>
+              <button class="btn-outline-custom btn-sm-custom" style="font-size:0.78rem;" onclick="showToast('Message sent!')"><i class="fas fa-comment"></i> Message</button>
+            </div>
+          </div>
+
+          <!-- Order 2 -->
+          <div style="background:var(--surface-3);border-radius:var(--radius-sm);padding:1rem;">
+            <div class="d-flex justify-content-between align-items-start mb-2 flex-wrap gap-2">
+              <div>
+                <div style="font-family:'Syne',sans-serif;font-weight:600;font-size:0.92rem;">Social Media Posts Pack (5 posts)</div>
+                <div style="font-size:0.78rem;color:var(--text-muted);">Buyer: Sneha Patel · Order #SM-0039</div>
+              </div>
+              <span class="badge-custom badge-accent">Pending Start</span>
+            </div>
+            <div class="d-flex gap-3 flex-wrap" style="font-size:0.8rem;color:var(--text-muted);margin-bottom:0.75rem;">
+              <span><i class="fas fa-rupee-sign" style="color:var(--accent-4);"></i> ₹750</span>
+              <span><i class="fas fa-clock" style="color:var(--accent);"></i> Due in 3 days</span>
+            </div>
+            <div class="d-flex gap-2">
+              <button class="btn-primary-custom btn-sm-custom" style="border:none;font-size:0.78rem;" onclick="showToast('Order accepted! Requirements sent.')"><i class="fas fa-play"></i> Accept & Start</button>
+              <button class="btn-outline-custom btn-sm-custom" style="font-size:0.78rem;" onclick="showToast('Message sent!')"><i class="fas fa-comment"></i> Message</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- RECENT ORDERS TABLE -->
+        <div class="card-dark p-4 mb-4">
+          <div class="d-flex justify-content-between align-items-center mb-3">
+            <h5 style="font-family:'Syne',sans-serif;font-weight:700;margin:0;">Order History</h5>
+            <select class="form-select form-dark" style="width:auto;font-size:0.82rem;padding:0.3rem 0.75rem!important;">
+              <option>All Time</option>
+              <option>This Month</option>
+              <option>Last 3 Months</option>
+            </select>
+          </div>
+          <div style="overflow-x:auto;">
+            <table class="table table-dark-custom mb-0">
+              <thead>
+                <tr>
+                  <th>Order</th>
+                  <th>Buyer</th>
+                  <th>Amount</th>
+                  <th>Status</th>
+                  <th>Date</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><span style="font-family:'JetBrains Mono',monospace;font-size:0.78rem;">#SM-0037</span><br><span style="font-size:0.78rem;color:var(--text-muted);">Logo Design</span></td>
+                  <td>Rahul G.</td>
+                  <td style="color:var(--accent-4);">+₹424</td>
+                  <td><span class="badge-custom badge-green" style="font-size:0.72rem;">Completed</span></td>
+                  <td style="font-size:0.78rem;color:var(--text-muted);">Feb 20</td>
+                </tr>
+                <tr>
+                  <td><span style="font-family:'JetBrains Mono',monospace;font-size:0.78rem;">#SM-0035</span><br><span style="font-size:0.78rem;color:var(--text-muted);">UI Mockup</span></td>
+                  <td>Aisha M.</td>
+                  <td style="color:var(--accent-4);">+₹1,020</td>
+                  <td><span class="badge-custom badge-green" style="font-size:0.72rem;">Completed</span></td>
+                  <td style="font-size:0.78rem;color:var(--text-muted);">Feb 15</td>
+                </tr>
+                <tr>
+                  <td><span style="font-family:'JetBrains Mono',monospace;font-size:0.78rem;">#SM-0031</span><br><span style="font-size:0.78rem;color:var(--text-muted);">Brand Kit</span></td>
+                  <td>Tech Corp</td>
+                  <td style="color:var(--accent-4);">+₹1,700</td>
+                  <td><span class="badge-custom badge-green" style="font-size:0.72rem;">Completed</span></td>
+                  <td style="font-size:0.78rem;color:var(--text-muted);">Feb 8</td>
+                </tr>
+                <tr>
+                  <td><span style="font-family:'JetBrains Mono',monospace;font-size:0.78rem;">#SM-0028</span><br><span style="font-size:0.78rem;color:var(--text-muted);">Social Posts</span></td>
+                  <td>Neha S.</td>
+                  <td style="color:var(--accent-2);">-₹350</td>
+                  <td><span class="badge-custom badge-red" style="font-size:0.72rem;">Cancelled</span></td>
+                  <td style="font-size:0.78rem;color:var(--text-muted);">Jan 28</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- RIGHT COLUMN -->
+      <div class="col-lg-4">
+        <!-- Earnings Card -->
+        <div class="card-dark p-4 mb-3" style="background:linear-gradient(135deg,rgba(108,99,255,0.15),rgba(107,203,119,0.1));border-color:rgba(108,99,255,0.25);">
+          <div style="font-size:0.82rem;color:var(--text-muted);margin-bottom:0.25rem;">Available Balance</div>
+          <div style="font-family:'Syne',sans-serif;font-weight:800;font-size:2.25rem;color:var(--accent-4);margin-bottom:0.5rem;">₹3,570</div>
+          <div style="font-size:0.78rem;color:var(--text-muted);margin-bottom:1.25rem;">₹4,850 pending escrow release</div>
+          <button class="btn-primary-custom w-100 justify-content-center" style="border:none;" onclick="showToast('Withdrawal initiated! Arrives in 1-2 days.')">
+            <i class="fas fa-arrow-down"></i> Withdraw to UPI
+          </button>
+        </div>
+
+        <!-- Profile Completion -->
+        <div class="card-dark p-4 mb-3">
+          <h6 style="font-family:'Syne',sans-serif;font-weight:700;margin-bottom:1rem;">Profile Strength</h6>
+          <div class="d-flex align-items-center gap-3 mb-3">
+            <div style="position:relative;width:60px;height:60px;">
+              <svg viewBox="0 0 60 60" style="width:60px;height:60px;transform:rotate(-90deg);">
+                <circle cx="30" cy="30" r="25" fill="none" stroke="var(--surface-3)" stroke-width="5"/>
+                <circle cx="30" cy="30" r="25" fill="none" stroke="var(--accent)" stroke-width="5" stroke-dasharray="157" stroke-dashoffset="47" stroke-linecap="round"/>
+              </svg>
+              <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:'Syne',sans-serif;font-weight:800;font-size:0.85rem;">70%</div>
+            </div>
+            <div>
+              <div style="font-weight:600;font-size:0.9rem;">Good Profile</div>
+              <div style="font-size:0.78rem;color:var(--text-muted);">Add more to get more orders</div>
+            </div>
+          </div>
+          <div class="d-flex flex-column gap-2" style="font-size:0.82rem;">
+            <div style="display:flex;align-items:center;gap:0.5rem;"><i class="fas fa-check-circle" style="color:var(--accent-4);"></i> Profile photo ✓</div>
+            <div style="display:flex;align-items:center;gap:0.5rem;"><i class="fas fa-check-circle" style="color:var(--accent-4);"></i> College verified ✓</div>
+            <div style="display:flex;align-items:center;gap:0.5rem;"><i class="fas fa-check-circle" style="color:var(--accent-4);"></i> 1+ services listed ✓</div>
+            <div style="display:flex;align-items:center;gap:0.5rem;color:var(--text-muted);"><i class="fas fa-circle" style="color:var(--text-dim);"></i> Add portfolio samples</div>
+            <div style="display:flex;align-items:center;gap:0.5rem;color:var(--text-muted);"><i class="fas fa-circle" style="color:var(--text-dim);"></i> Link UPI for payments</div>
+            <div style="display:flex;align-items:center;gap:0.5rem;color:var(--text-muted);"><i class="fas fa-circle" style="color:var(--text-dim);"></i> Add skills & bio</div>
+          </div>
+        </div>
+
+        <!-- Collab Requests -->
+        <div class="card-dark p-4">
+          <h6 style="font-family:'Syne',sans-serif;font-weight:700;margin-bottom:1rem;">Collab Requests <span style="background:var(--accent-2);color:#fff;border-radius:50px;padding:0.1rem 0.5rem;font-size:0.72rem;">2</span></h6>
+          <div class="d-flex flex-column gap-3">
+            <div style="background:var(--surface-3);border-radius:var(--radius-sm);padding:0.85rem;">
+              <div class="d-flex align-items-center gap-2 mb-2">
+                <div class="avatar-xs avatar-placeholder" style="font-size:0.65rem;background:linear-gradient(135deg,var(--accent),var(--accent-2));">A</div>
+                <div>
+                  <div style="font-size:0.84rem;font-weight:600;">Arjun Verma</div>
+                  <div style="font-size:0.72rem;color:var(--text-muted);">Full-Stack Dev · AKTU</div>
+                </div>
+              </div>
+              <p style="font-size:0.78rem;color:var(--text-muted);margin-bottom:0.75rem;">"Need a designer to team up on a website project. ₹8,000 total, 60/40 split."</p>
+              <div class="d-flex gap-2">
+                <button class="btn-primary-custom btn-sm-custom" style="border:none;font-size:0.75rem;" onclick="showToast('Collab accepted!')"><i class="fas fa-check"></i> Accept</button>
+                <button class="btn-outline-custom btn-sm-custom" style="font-size:0.75rem;" onclick="showToast('Declined.')"><i class="fas fa-times"></i> Decline</button>
+              </div>
+            </div>
+            <div style="background:var(--surface-3);border-radius:var(--radius-sm);padding:0.85rem;">
+              <div class="d-flex align-items-center gap-2 mb-2">
+                <div class="avatar-xs avatar-placeholder" style="font-size:0.65rem;background:linear-gradient(135deg,#6bcb77,#ffd93d);">R</div>
+                <div>
+                  <div style="font-size:0.84rem;font-weight:600;">Riya Mehta</div>
+                  <div style="font-size:0.72rem;color:var(--text-muted);">Video Editor · Sharda</div>
+                </div>
+              </div>
+              <p style="font-size:0.78rem;color:var(--text-muted);margin-bottom:0.75rem;">"Working on a YouTube channel project, need thumbnail designs. 50/50 split, easy project!"</p>
+              <div class="d-flex gap-2">
+                <button class="btn-primary-custom btn-sm-custom" style="border:none;font-size:0.75rem;" onclick="showToast('Collab accepted!')"><i class="fas fa-check"></i> Accept</button>
+                <button class="btn-outline-custom btn-sm-custom" style="font-size:0.75rem;" onclick="showToast('Declined.')"><i class="fas fa-times"></i> Decline</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

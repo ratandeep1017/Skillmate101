@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Priya Sharma – SkillMate Profile</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg" id="mainNav">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">Skill<span>Mate</span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav mx-auto gap-1">
+        <li><a class="nav-link" href="index.html">Home</a></li>
+        <li><a class="nav-link" href="browse.html">Browse Services</a></li>
+        <li><a class="nav-link" href="collab.html">Collab</a></li>
+        <li><a class="nav-link" href="ai-mentor.html">AI Mentor</a></li>
+      </ul>
+      <div class="d-flex gap-2"><a href="dashboard.html" class="btn-outline-custom btn-sm-custom">Dashboard</a></div>
+    </div>
+  </div>
+</nav>
+
+<!-- PROFILE HERO -->
+<div style="margin-top:64px;background:var(--surface);border-bottom:1px solid var(--border);padding:3rem 0;">
+  <div class="container">
+    <div class="row align-items-start g-4">
+      <div class="col-auto">
+        <div class="profile-avatar-wrap">
+          <div style="width:100px;height:100px;border-radius:50%;background:linear-gradient(135deg,var(--accent),var(--accent-2));display:flex;align-items:center;justify-content:center;font-size:2.5rem;border:3px solid rgba(108,99,255,0.4);">🎨</div>
+          <div class="online-dot" style="width:16px;height:16px;border-width:3px;"></div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="d-flex align-items-center gap-2 mb-1 flex-wrap">
+          <h1 style="font-family:'Syne',sans-serif;font-weight:800;font-size:1.75rem;margin:0;">Priya Sharma</h1>
+          <span class="badge-custom badge-green"><i class="fas fa-shield-alt"></i> Verified Student</span>
+        </div>
+        <div style="color:var(--text-muted);font-size:0.9rem;margin-bottom:0.75rem;">
+          <i class="fas fa-university" style="color:var(--accent);"></i> GL Bajaj Institute · MCA 2nd Year · Greater Noida
+        </div>
+        <p style="color:var(--text-muted);font-size:0.92rem;max-width:580px;line-height:1.7;margin-bottom:1rem;">
+          Passionate graphic designer specialising in logo design, branding, and UI/UX. 2+ years of freelance experience with 27 happy clients. Available for logos, social media kits, app UI, and brand identity projects.
+        </p>
+        <div class="d-flex flex-wrap gap-2 mb-3">
+          <span class="badge-custom badge-accent">Logo Design</span>
+          <span class="badge-custom badge-accent">UI/UX</span>
+          <span class="badge-custom badge-accent">Canva</span>
+          <span class="badge-custom badge-accent">Figma</span>
+          <span class="badge-custom badge-yellow">Adobe Illustrator</span>
+          <span class="badge-custom badge-yellow">Brand Identity</span>
+        </div>
+        <div class="d-flex flex-wrap gap-2">
+          <button class="btn-primary-custom btn-sm-custom" style="border:none;" onclick="showToast('Collab request sent!')">🤝 Collab</button>
+          <button class="btn-outline-custom btn-sm-custom" onclick="showToast('Message sent to Priya!')"><i class="fas fa-comment"></i> Message</button>
+          <button class="btn-outline-custom btn-sm-custom" onclick="showToast('Profile shared!')"><i class="fas fa-share-alt"></i></button>
+        </div>
+      </div>
+      <div class="col-md-auto">
+        <div class="row g-3" style="max-width:260px;">
+          <div class="col-6">
+            <div class="stat-chip">
+              <div class="stat-value">27</div>
+              <div class="stat-label">Orders Done</div>
+            </div>
+          </div>
+          <div class="col-6">
+            <div class="stat-chip">
+              <div class="stat-value" style="color:var(--accent-3);">4.9</div>
+              <div class="stat-label">Avg. Rating</div>
+            </div>
+          </div>
+          <div class="col-6">
+            <div class="stat-chip">
+              <div class="stat-value">100%</div>
+              <div class="stat-label">On-time Rate</div>
+            </div>
+          </div>
+          <div class="col-6">
+            <div class="stat-chip">
+              <div class="stat-value">2yr</div>
+              <div class="stat-label">Experience</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="container section-sm">
+  <div class="row g-4">
+    <!-- LEFT: Services & Portfolio -->
+    <div class="col-lg-8">
+      <div data-tab-group>
+        <div class="tab-nav">
+          <button class="tab-btn active" data-tab="tab-services">Services (4)</button>
+          <button class="tab-btn" data-tab="tab-portfolio">Portfolio</button>
+          <button class="tab-btn" data-tab="tab-reviews-p">Reviews (27)</button>
+        </div>
+
+        <!-- SERVICES TAB -->
+        <div id="tab-services" class="tab-pane active">
+          <div class="row g-3">
+            <div class="col-sm-6">
+              <a href="service-detail.html" class="service-card">
+                <div class="service-card-img">🎨</div>
+                <div class="service-card-body">
+                  <div class="service-card-title">Professional logo design with 3 revisions for startups and brands</div>
+                  <div class="rating"><i class="fas fa-star"></i> 4.9 <span style="color:var(--text-dim)">(27)</span></div>
+                  <div class="price-line"><span style="font-size:0.76rem;color:var(--text-muted);">Starting at</span><span class="price">₹499</span></div>
+                </div>
+              </a>
+            </div>
+            <div class="col-sm-6">
+              <a href="service-detail.html" class="service-card">
+                <div class="service-card-img">📱</div>
+                <div class="service-card-body">
+                  <div class="service-card-title">UI/UX wireframes and Figma design for mobile apps</div>
+                  <div class="rating"><i class="fas fa-star"></i> 5.0 <span style="color:var(--text-dim)">(8)</span></div>
+                  <div class="price-line"><span style="font-size:0.76rem;color:var(--text-muted);">Starting at</span><span class="price">₹1,200</span></div>
+                </div>
+              </a>
+            </div>
+            <div class="col-sm-6">
+              <a href="service-detail.html" class="service-card">
+                <div class="service-card-img">📸</div>
+                <div class="service-card-body">
+                  <div class="service-card-title">Instagram post designs and complete social media kit</div>
+                  <div class="rating"><i class="fas fa-star"></i> 4.8 <span style="color:var(--text-dim)">(12)</span></div>
+                  <div class="price-line"><span style="font-size:0.76rem;color:var(--text-muted);">Starting at</span><span class="price">₹350</span></div>
+                </div>
+              </a>
+            </div>
+            <div class="col-sm-6">
+              <a href="service-detail.html" class="service-card">
+                <div class="service-card-img">🖨️</div>
+                <div class="service-card-body">
+                  <div class="service-card-title">Brochure, business card, and print material design</div>
+                  <div class="rating"><i class="fas fa-star"></i> 4.9 <span style="color:var(--text-dim)">(7)</span></div>
+                  <div class="price-line"><span style="font-size:0.76rem;color:var(--text-muted);">Starting at</span><span class="price">₹700</span></div>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- PORTFOLIO TAB -->
+        <div id="tab-portfolio" class="tab-pane">
+          <div class="row g-3">
+            <div class="col-6 col-md-4"><div style="background:var(--surface-2);border:1px solid var(--border);border-radius:var(--radius-sm);height:160px;display:flex;align-items:center;justify-content:center;font-size:3rem;cursor:pointer;transition:var(--transition);" onmouseenter="this.style.borderColor='var(--accent)'" onmouseleave="this.style.borderColor='var(--border)'">🎨</div></div>
+            <div class="col-6 col-md-4"><div style="background:var(--surface-2);border:1px solid var(--border);border-radius:var(--radius-sm);height:160px;display:flex;align-items:center;justify-content:center;font-size:3rem;cursor:pointer;transition:var(--transition);" onmouseenter="this.style.borderColor='var(--accent)'" onmouseleave="this.style.borderColor='var(--border)'">✏️</div></div>
+            <div class="col-6 col-md-4"><div style="background:var(--surface-2);border:1px solid var(--border);border-radius:var(--radius-sm);height:160px;display:flex;align-items:center;justify-content:center;font-size:3rem;cursor:pointer;transition:var(--transition);" onmouseenter="this.style.borderColor='var(--accent)'" onmouseleave="this.style.borderColor='var(--border)'">🖌️</div></div>
+            <div class="col-6 col-md-4"><div style="background:var(--surface-2);border:1px solid var(--border);border-radius:var(--radius-sm);height:160px;display:flex;align-items:center;justify-content:center;font-size:3rem;cursor:pointer;transition:var(--transition);" onmouseenter="this.style.borderColor='var(--accent)'" onmouseleave="this.style.borderColor='var(--border)'">📱</div></div>
+            <div class="col-6 col-md-4"><div style="background:var(--surface-2);border:1px solid var(--border);border-radius:var(--radius-sm);height:160px;display:flex;align-items:center;justify-content:center;font-size:3rem;cursor:pointer;transition:var(--transition);" onmouseenter="this.style.borderColor='var(--accent)'" onmouseleave="this.style.borderColor='var(--border)'">🎭</div></div>
+            <div class="col-6 col-md-4"><div style="background:var(--surface-2);border:1px solid var(--border);border-radius:var(--radius-sm);height:160px;display:flex;align-items:center;justify-content:center;font-size:3rem;cursor:pointer;transition:var(--transition);" onmouseenter="this.style.borderColor='var(--accent)'" onmouseleave="this.style.borderColor='var(--border)'">🖼️</div></div>
+          </div>
+        </div>
+
+        <!-- REVIEWS TAB -->
+        <div id="tab-reviews-p" class="tab-pane">
+          <div class="d-flex flex-column gap-3">
+            <div class="testimonial-card">
+              <div class="d-flex align-items-center gap-2 mb-2">
+                <div class="avatar-xs avatar-placeholder" style="font-size:0.65rem;background:linear-gradient(135deg,#6c63ff,#ff6b6b);">R</div>
+                <div><div style="font-size:0.88rem;font-weight:600;">Rahul Gupta</div><div style="font-size:0.76rem;color:var(--text-muted);">3 weeks ago · Logo Design</div></div>
+                <div class="rating ms-auto"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+              </div>
+              <p style="font-size:0.88rem;color:var(--text-muted);margin:0;">Absolutely brilliant work! Priya understood my brand vision perfectly. The logo was delivered ahead of schedule and the quality was far above what I expected for the price. Highly recommended!</p>
+            </div>
+            <div class="testimonial-card">
+              <div class="d-flex align-items-center gap-2 mb-2">
+                <div class="avatar-xs avatar-placeholder" style="font-size:0.65rem;background:linear-gradient(135deg,#6bcb77,#6c63ff);">S</div>
+                <div><div style="font-size:0.88rem;font-weight:600;">Sneha Kapoor</div><div style="font-size:0.76rem;color:var(--text-muted);">1 month ago · UI Design</div></div>
+                <div class="rating ms-auto"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+              </div>
+              <p style="font-size:0.88rem;color:var(--text-muted);margin:0;">She made the Figma mockups for our college app and they looked professional! 3 revisions without any fuss. Communication was excellent throughout. Will order again soon.</p>
+            </div>
+            <div class="testimonial-card">
+              <div class="d-flex align-items-center gap-2 mb-2">
+                <div class="avatar-xs avatar-placeholder" style="font-size:0.65rem;background:linear-gradient(135deg,#ffd93d,#ff6b6b);">M</div>
+                <div><div style="font-size:0.88rem;font-weight:600;">Mohit D.</div><div style="font-size:0.76rem;color:var(--text-muted);">6 weeks ago · Social Media</div></div>
+                <div class="rating ms-auto"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></div>
+              </div>
+              <p style="font-size:0.88rem;color:var(--text-muted);margin:0;">Good work on the Instagram posts. Minor revision was needed but she handled it quickly and professionally. Decent pricing for the quality. Would use again.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT: Sidebar -->
+    <div class="col-lg-4">
+      <div class="sidebar">
+        <div class="sidebar-card mb-3" style="background:linear-gradient(135deg,rgba(108,99,255,0.12),rgba(107,203,119,0.08));border-color:rgba(108,99,255,0.25);">
+          <div style="font-size:0.8rem;color:var(--text-muted);margin-bottom:0.25rem;">Response Time</div>
+          <div style="font-family:'Syne',sans-serif;font-weight:700;font-size:1.1rem;margin-bottom:0.75rem;"><i class="fas fa-clock" style="color:var(--accent);"></i> Avg. 2 hours</div>
+          <div style="font-size:0.8rem;color:var(--text-muted);margin-bottom:0.25rem;">Member Since</div>
+          <div style="font-family:'Syne',sans-serif;font-weight:700;font-size:0.9rem;">January 2025</div>
+        </div>
+
+        <div class="sidebar-card mb-3">
+          <h6 style="font-family:'Syne',sans-serif;font-weight:700;margin-bottom:0.75rem;">Languages</h6>
+          <div class="d-flex flex-column gap-1" style="font-size:0.86rem;color:var(--text-muted);">
+            <div>🇮🇳 Hindi <span style="color:var(--text);">(Native)</span></div>
+            <div>🇬🇧 English <span style="color:var(--text);">(Fluent)</span></div>
+          </div>
+        </div>
+
+        <div class="sidebar-card">
+          <h6 style="font-family:'Syne',sans-serif;font-weight:700;margin-bottom:0.75rem;">Contact Priya</h6>
+          <button class="btn-primary-custom w-100 justify-content-center mb-2" style="border:none;" onclick="showToast('Opening Priya\\'s service page...');window.location='service-detail.html'">
+            <i class="fas fa-shopping-cart"></i> Order a Service
+          </button>
+          <button class="btn-outline-custom w-100 justify-content-center mb-2" onclick="showToast('Collab request sent to Priya!')">
+            🤝 Send Collab Request
+          </button>
+          <button class="btn-outline-custom w-100 justify-content-center" onclick="showToast('Message sent!')">
+            <i class="fas fa-comment"></i> Send Message
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="container text-center" style="color:var(--text-dim);font-size:0.84rem;">
+    <a href="index.html" style="font-family:'Syne',sans-serif;font-weight:800;font-size:1.2rem;color:var(--text);text-decoration:none;">Skill<span style="color:var(--accent);">Mate</span></a>
+    <div class="mt-2">© 2025 SkillMate · Made for Indian Students</div>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

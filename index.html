@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SkillMate – Turn Your Talent Into Pocket Money</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ── NAVBAR ── -->
+<nav class="navbar navbar-expand-lg" id="mainNav">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">Skill<span>Mate</span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav mx-auto gap-1">
+        <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="browse.html">Browse Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="collab.html">Collab</a></li>
+        <li class="nav-item"><a class="nav-link" href="ai-mentor.html">AI Mentor</a></li>
+      </ul>
+      <div class="d-flex gap-2 align-items-center">
+        <a href="login.html" class="btn-outline-custom btn-sm-custom">Log In</a>
+        <a href="login.html?tab=register" class="btn-primary-custom btn-sm-custom">Join Free</a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- ── HERO ── -->
+<section class="hero">
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+  <div class="orb orb-3"></div>
+
+  <!-- Floating Mini Cards -->
+  <div class="floating-card" style="top:20%;left:5%;">
+    <span style="color:var(--accent-4)">✓</span> Order Delivered · ₹1,200
+  </div>
+  <div class="floating-card" style="bottom:30%;right:4%;">
+    <span style="color:var(--accent-3)">⭐</span> New 5-star review!
+  </div>
+  <div class="floating-card" style="top:60%;left:6%;">
+    <span style="color:var(--accent)">🤝</span> Collab request received
+  </div>
+
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-lg-7">
+        <div class="hero-eyebrow fade-up">
+          <div class="pulse-dot"></div>
+          India's #1 Student Skill Marketplace
+        </div>
+        <h1 class="display mb-4 fade-up">
+          Turn Your<br>
+          <span class="gradient-text">Talent Into</span><br>
+          Pocket Money
+        </h1>
+        <p class="lead mb-5 fade-up" style="color:var(--text-muted);max-width:520px;font-size:1.1rem;">
+          SkillMate is the college-exclusive platform where students earn real money by offering their skills — verified, safe, and beginner-friendly.
+        </p>
+        <div class="d-flex flex-wrap gap-3 mb-5 fade-up">
+          <a href="login.html?tab=register" class="btn-primary-custom">
+            <i class="fas fa-rocket"></i> Get Started Free
+          </a>
+          <a href="browse.html" class="btn-outline-custom">
+            <i class="fas fa-compass"></i> Browse Services
+          </a>
+        </div>
+        <div class="row g-3 fade-up" style="max-width:500px;">
+          <div class="col-4">
+            <div class="stat-chip">
+              <div class="stat-value"><span class="counter" data-target="12000" data-suffix="+">0</span></div>
+              <div class="stat-label">Students</div>
+            </div>
+          </div>
+          <div class="col-4">
+            <div class="stat-chip">
+              <div class="stat-value"><span class="counter" data-target="8500" data-suffix="+">0</span></div>
+              <div class="stat-label">Services Listed</div>
+            </div>
+          </div>
+          <div class="col-4">
+            <div class="stat-chip">
+              <div class="stat-value"><span class="counter" data-target="42" data-suffix="+">0</span></div>
+              <div class="stat-label">Colleges</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-5 d-none d-lg-block">
+        <div style="position:relative;padding:2rem;">
+          <!-- Hero visual: stacked profile cards -->
+          <div style="background:var(--surface-2);border:1px solid var(--border);border-radius:var(--radius-lg);padding:1.5rem;margin-bottom:1rem;animation:float 5s ease-in-out infinite;">
+            <div class="d-flex align-items-center gap-3 mb-3">
+              <div class="avatar-md avatar-placeholder" style="font-size:1.2rem;">🎨</div>
+              <div>
+                <div style="font-family:'Syne',sans-serif;font-weight:700;">Priya Sharma</div>
+                <div style="font-size:0.8rem;color:var(--text-muted);">GL Bajaj · Graphic Designer</div>
+              </div>
+              <span class="badge-custom badge-green ms-auto">Active</span>
+            </div>
+            <div class="d-flex gap-2 flex-wrap">
+              <span class="badge-custom badge-accent">Logo Design</span>
+              <span class="badge-custom badge-accent">UI/UX</span>
+              <span class="badge-custom badge-yellow">Canva</span>
+            </div>
+            <div class="price-line">
+              <div class="rating"><i class="fas fa-star"></i> 4.9 <span style="color:var(--text-dim)">(27 reviews)</span></div>
+              <div class="price">From ₹499</div>
+            </div>
+          </div>
+          <div style="background:var(--surface-2);border:1px solid var(--border);border-radius:var(--radius-lg);padding:1.5rem;animation:float 5s ease-in-out infinite 2.5s;">
+            <div class="d-flex align-items-center gap-3 mb-3">
+              <div class="avatar-md avatar-placeholder" style="font-size:1.2rem;">💻</div>
+              <div>
+                <div style="font-family:'Syne',sans-serif;font-weight:700;">Arjun Singh</div>
+                <div style="font-size:0.8rem;color:var(--text-muted);">AKTU · Full-Stack Dev</div>
+              </div>
+              <span class="badge-custom badge-green ms-auto">Active</span>
+            </div>
+            <div class="d-flex gap-2 flex-wrap">
+              <span class="badge-custom badge-accent">PHP</span>
+              <span class="badge-custom badge-accent">React</span>
+              <span class="badge-custom badge-yellow">MySQL</span>
+            </div>
+            <div class="price-line">
+              <div class="rating"><i class="fas fa-star"></i> 5.0 <span style="color:var(--text-dim)">(14 reviews)</span></div>
+              <div class="price">From ₹1,500</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── TRUSTED BY ── -->
+<section class="section-sm" style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container text-center">
+    <p class="mb-4" style="font-size:0.82rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--text-dim);font-weight:600;">Trusted by students from</p>
+    <div class="d-flex flex-wrap justify-content-center gap-4 align-items-center" style="opacity:0.5;">
+      <div style="font-family:'Syne',sans-serif;font-weight:700;font-size:1.1rem;">GL Bajaj</div>
+      <div style="width:1px;height:20px;background:var(--border)"></div>
+      <div style="font-family:'Syne',sans-serif;font-weight:700;font-size:1.1rem;">AKTU</div>
+      <div style="width:1px;height:20px;background:var(--border)"></div>
+      <div style="font-family:'Syne',sans-serif;font-weight:700;font-size:1.1rem;">Sharda University</div>
+      <div style="width:1px;height:20px;background:var(--border)"></div>
+      <div style="font-family:'Syne',sans-serif;font-weight:700;font-size:1.1rem;">Amity</div>
+      <div style="width:1px;height:20px;background:var(--border)"></div>
+      <div style="font-family:'Syne',sans-serif;font-weight:700;font-size:1.1rem;">Bennett</div>
+    </div>
+  </div>
+</section>
+
+<!-- ── CATEGORIES ── -->
+<section class="section">
+  <div class="container">
+    <div class="text-center mb-5 fade-up">
+      <span class="badge-custom badge-accent mb-3">Explore Categories</span>
+      <h2 class="title-lg">Every Skill Has<br><span class="gradient-text">Market Value</span></h2>
+      <p style="color:var(--text-muted);max-width:480px;margin:1rem auto 0;">Whatever you're good at, there's someone ready to pay for it.</p>
+    </div>
+    <div class="row g-3">
+      <div class="col-6 col-md-3 fade-up">
+        <a href="browse.html?cat=webdev" class="card-dark p-3 text-center text-decoration-none d-block" style="color:inherit;">
+          <div style="font-size:2.5rem;margin-bottom:0.75rem;">💻</div>
+          <div style="font-family:'Syne',sans-serif;font-weight:700;font-size:0.95rem;">Web Development</div>
+          <div style="font-size:0.8rem;color:var(--text-muted);margin-top:0.25rem;">420+ services</div>
+        </a>
+      </div>
+      <div class="col-6 col-md-3 fade-up">
+        <a href="browse.html?cat=design" class="card-dark p-3 text-center text-decoration-none d-block" style="color:inherit;">
+          <div style="font-size:2.5rem;margin-bottom:0.75rem;">🎨</div>
+          <div style="font-family:'Syne',sans-serif;font-weight:700;font-size:0.95rem;">Graphic Design</div>
+          <div style="font-size:0.8rem;color:var(--text-muted);margin-top:0.25rem;">380+ services</div>
+        </a>
+      </div>
+      <div class="col-6 col-md-3 fade-up">
+        <a href="browse.html?cat=video" class="card-dark p-3 text-center text-decoration-none d-block" style="color:inherit;">
+          <div style="font-size:2.5rem;margin-bottom:0.75rem;">🎬</div>
+          <div style="font-family:'Syne',sans-serif;font-weight:700;font-size:0.95rem;">Video Editing</div>
+          <div style="font-size:0.8rem;color:var(--text-muted);margin-top:0.25rem;">310+ services</div>
+        </a>
+      </div>
+      <div class="col-6 col-md-3 fade-up">
+        <a href="browse.html?cat=writing" class="card-dark p-3 text-center text-decoration-none d-block" style="color:inherit;">
+          <div style="font-size:2.5rem;margin-bottom:0.75rem;">✍️</div>
+          <div style="font-family:'Syne',sans-serif;font-weight:700;font-size:0.95rem;">Content Writing</div>
+          <div style="font-size:0.8rem;color:var(--text-muted);margin-top:0.25rem;">290+ services</div>
+        </a>
+      </div>
+      <div class="col-6 col-md-3 fade-up">
+        <a href="browse.html?cat=tutor" class="card-dark p-3 text-center text-decoration-none d-block" style="color:inherit;">
+          <div style="font-size:2.5rem;margin-bottom:0.75rem;">📚</div>
+          <div style="font-family:'Syne',sans-serif;font-weight:700;font-size:0.95rem;">Tutoring</div>
+          <div style="font-size:0.8rem;color:var(--text-muted);margin-top:0.25rem;">520+ services</div>
+        </a>
+      </div>
+      <div class="col-6 col-md-3 fade-up">
+        <a href="browse.html?cat=music" class="card-dark p-3 text-center text-decoration-none d-block" style="color:inherit;">
+          <div style="font-size:2.5rem;margin-bottom:0.75rem;">🎵</div>
+          <div style="font-family:'Syne',sans-serif;font-weight:700;font-size:0.95rem;">Music & Audio</div>
+          <div style="font-size:0.8rem;color:var(--text-muted);margin-top:0.25rem;">180+ services</div>
+        </a>
+      </div>
+      <div class="col-6 col-md-3 fade-up">
+        <a href="browse.html?cat=fashion" class="card-dark p-3 text-center text-decoration-none d-block" style="color:inherit;">
+          <div style="font-size:2.5rem;margin-bottom:0.75rem;">👗</div>
+          <div style="font-family:'Syne',sans-serif;font-weight:700;font-size:0.95rem;">Fashion Design</div>
+          <div style="font-size:0.8rem;color:var(--text-muted);margin-top:0.25rem;">95+ services</div>
+        </a>
+      </div>
+      <div class="col-6 col-md-3 fade-up">
+        <a href="browse.html?cat=it" class="card-dark p-3 text-center text-decoration-none d-block" style="color:inherit;">
+          <div style="font-size:2.5rem;margin-bottom:0.75rem;">🔧</div>
+          <div style="font-family:'Syne',sans-serif;font-weight:700;font-size:0.95rem;">IT Support</div>
+          <div style="font-size:0.8rem;color:var(--text-muted);margin-top:0.25rem;">145+ services</div>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── FEATURED SERVICES ── -->
+<section class="section" style="background:var(--surface);">
+  <div class="container">
+    <div class="d-flex justify-content-between align-items-end mb-5 fade-up flex-wrap gap-3">
+      <div>
+        <span class="badge-custom badge-yellow mb-3">Trending Now</span>
+        <h2 class="title-lg">Featured <span class="gradient-text">Services</span></h2>
+      </div>
+      <a href="browse.html" class="btn-outline-custom btn-sm-custom">View All <i class="fas fa-arrow-right"></i></a>
+    </div>
+    <div class="row g-4">
+      <div class="col-sm-6 col-lg-3 fade-up">
+        <a href="service-detail.html" class="service-card">
+          <div class="service-card-img">🎨</div>
+          <div class="service-card-body">
+            <div class="service-card-seller">
+              <div class="avatar-xs avatar-placeholder" style="font-size:0.7rem;width:26px;height:26px;">P</div>
+              <span style="font-size:0.8rem;color:var(--text-muted);">Priya S.</span>
+              <span class="badge-custom badge-green ms-auto" style="font-size:0.7rem;padding:0.2rem 0.6rem;">Verified</span>
+            </div>
+            <div class="service-card-title">I will design a professional logo for your startup or brand</div>
+            <div class="rating"><i class="fas fa-star"></i> 4.9 <span style="color:var(--text-dim)">(27)</span></div>
+            <div class="price-line">
+              <span style="font-size:0.78rem;color:var(--text-muted);">Starting at</span>
+              <span class="price">₹499</span>
+            </div>
+          </div>
+        </a>
+      </div>
+      <div class="col-sm-6 col-lg-3 fade-up">
+        <a href="service-detail.html" class="service-card">
+          <div class="service-card-img">💻</div>
+          <div class="service-card-body">
+            <div class="service-card-seller">
+              <div class="avatar-xs avatar-placeholder" style="font-size:0.7rem;width:26px;height:26px;">A</div>
+              <span style="font-size:0.8rem;color:var(--text-muted);">Arjun S.</span>
+              <span class="badge-custom badge-green ms-auto" style="font-size:0.7rem;padding:0.2rem 0.6rem;">Verified</span>
+            </div>
+            <div class="service-card-title">I will build a responsive website using PHP, MySQL and Bootstrap</div>
+            <div class="rating"><i class="fas fa-star"></i> 5.0 <span style="color:var(--text-dim)">(14)</span></div>
+            <div class="price-line">
+              <span style="font-size:0.78rem;color:var(--text-muted);">Starting at</span>
+              <span class="price">₹1,500</span>
+            </div>
+          </div>
+        </a>
+      </div>
+      <div class="col-sm-6 col-lg-3 fade-up">
+        <a href="service-detail.html" class="service-card">
+          <div class="service-card-img">🎬</div>
+          <div class="service-card-body">
+            <div class="service-card-seller">
+              <div class="avatar-xs avatar-placeholder" style="font-size:0.7rem;width:26px;height:26px;">R</div>
+              <span style="font-size:0.8rem;color:var(--text-muted);">Riya M.</span>
+              <span class="badge-custom badge-green ms-auto" style="font-size:0.7rem;padding:0.2rem 0.6rem;">Verified</span>
+            </div>
+            <div class="service-card-title">I will edit your Instagram reel or YouTube short with transitions</div>
+            <div class="rating"><i class="fas fa-star"></i> 4.8 <span style="color:var(--text-dim)">(41)</span></div>
+            <div class="price-line">
+              <span style="font-size:0.78rem;color:var(--text-muted);">Starting at</span>
+              <span class="price">₹350</span>
+            </div>
+          </div>
+        </a>
+      </div>
+      <div class="col-sm-6 col-lg-3 fade-up">
+        <a href="service-detail.html" class="service-card">
+          <div class="service-card-img">📚</div>
+          <div class="service-card-body">
+            <div class="service-card-seller">
+              <div class="avatar-xs avatar-placeholder" style="font-size:0.7rem;width:26px;height:26px;">K</div>
+              <span style="font-size:0.8rem;color:var(--text-muted);">Karan T.</span>
+              <span class="badge-custom badge-green ms-auto" style="font-size:0.7rem;padding:0.2rem 0.6rem;">Verified</span>
+            </div>
+            <div class="service-card-title">I will tutor you in Data Structures & Algorithms for placement prep</div>
+            <div class="rating"><i class="fas fa-star"></i> 4.9 <span style="color:var(--text-dim)">(56)</span></div>
+            <div class="price-line">
+              <span style="font-size:0.78rem;color:var(--text-muted);">Starting at</span>
+              <span class="price">₹200/hr</span>
+            </div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── HOW IT WORKS ── -->
+<section class="section">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-5 fade-up">
+        <span class="badge-custom badge-accent mb-3">Simple Process</span>
+        <h2 class="title-lg mb-4">How <span class="gradient-text">SkillMate</span> Works</h2>
+        <div class="d-flex flex-column gap-4">
+          <div class="step-item">
+            <div class="step-num">01</div>
+            <div>
+              <h5 style="font-family:'Syne',sans-serif;font-weight:700;margin-bottom:0.25rem;">Register with College Email</h5>
+              <p style="color:var(--text-muted);font-size:0.9rem;margin:0;">Use your institutional email (e.g. @glbitm.ac.in) to verify your student status.</p>
+            </div>
+          </div>
+          <div class="step-item">
+            <div class="step-num">02</div>
+            <div>
+              <h5 style="font-family:'Syne',sans-serif;font-weight:700;margin-bottom:0.25rem;">List Your Services</h5>
+              <p style="color:var(--text-muted);font-size:0.9rem;margin:0;">Create service listings with your portfolio samples, pricing, and delivery timeline.</p>
+            </div>
+          </div>
+          <div class="step-item">
+            <div class="step-num">03</div>
+            <div>
+              <h5 style="font-family:'Syne',sans-serif;font-weight:700;margin-bottom:0.25rem;">Get Orders & Deliver</h5>
+              <p style="color:var(--text-muted);font-size:0.9rem;margin:0;">Buyers place orders with upfront payment. Complete the work and get paid via UPI.</p>
+            </div>
+          </div>
+          <div class="step-item">
+            <div class="step-num">04</div>
+            <div>
+              <h5 style="font-family:'Syne',sans-serif;font-weight:700;margin-bottom:0.25rem;">Build Your Portfolio</h5>
+              <p style="color:var(--text-muted);font-size:0.9rem;margin:0;">Every completed project automatically adds to your profile — a living resume.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-7 fade-up">
+        <!-- Commission comparison -->
+        <div class="card-dark p-4 mb-3">
+          <h5 style="font-family:'Syne',sans-serif;font-weight:700;margin-bottom:1.25rem;">Why SkillMate Over Fiverr?</h5>
+          <div class="mb-3">
+            <div class="d-flex justify-content-between mb-1">
+              <span style="font-size:0.88rem;">SkillMate Commission</span>
+              <span style="color:var(--accent-4);font-weight:600;">15%</span>
+            </div>
+            <div class="progress-dark"><div class="progress-bar-custom" style="width:15%;background:var(--accent-4);"></div></div>
+          </div>
+          <div class="mb-3">
+            <div class="d-flex justify-content-between mb-1">
+              <span style="font-size:0.88rem;">Fiverr Commission</span>
+              <span style="color:var(--accent-2);font-weight:600;">20%+</span>
+            </div>
+            <div class="progress-dark"><div class="progress-bar-custom" style="width:20%;background:var(--accent-2);"></div></div>
+          </div>
+          <div class="mb-3">
+            <div class="d-flex justify-content-between mb-1">
+              <span style="font-size:0.88rem;">Upwork Commission</span>
+              <span style="color:var(--accent-2);font-weight:600;">Up to 20%</span>
+            </div>
+            <div class="progress-dark"><div class="progress-bar-custom" style="width:20%;background:var(--accent-2);"></div></div>
+          </div>
+        </div>
+        <div class="row g-3">
+          <div class="col-6">
+            <div class="card-dark p-3 text-center">
+              <div style="font-size:1.75rem;margin-bottom:0.5rem;">🔒</div>
+              <div style="font-family:'Syne',sans-serif;font-weight:700;font-size:0.9rem;">College Verified</div>
+              <div style="font-size:0.78rem;color:var(--text-muted);margin-top:0.25rem;">Only real students participate</div>
+            </div>
+          </div>
+          <div class="col-6">
+            <div class="card-dark p-3 text-center">
+              <div style="font-size:1.75rem;margin-bottom:0.5rem;">🤖</div>
+              <div style="font-family:'Syne',sans-serif;font-weight:700;font-size:0.9rem;">AI Mentor</div>
+              <div style="font-size:0.78rem;color:var(--text-muted);margin-top:0.25rem;">Write proposals & price right</div>
+            </div>
+          </div>
+          <div class="col-6">
+            <div class="card-dark p-3 text-center">
+              <div style="font-size:1.75rem;margin-bottom:0.5rem;">🤝</div>
+              <div style="font-family:'Syne',sans-serif;font-weight:700;font-size:0.9rem;">Collab Feature</div>
+              <div style="font-size:0.78rem;color:var(--text-muted);margin-top:0.25rem;">Team up with peer students</div>
+            </div>
+          </div>
+          <div class="col-6">
+            <div class="card-dark p-3 text-center">
+              <div style="font-size:1.75rem;margin-bottom:0.5rem;">📱</div>
+              <div style="font-family:'Syne',sans-serif;font-weight:700;font-size:0.9rem;">UPI Payments</div>
+              <div style="font-size:0.78rem;color:var(--text-muted);margin-top:0.25rem;">Instant INR settlements</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── TESTIMONIALS ── -->
+<section class="section" style="background:var(--surface);">
+  <div class="container">
+    <div class="text-center mb-5 fade-up">
+      <span class="badge-custom badge-red mb-3">Student Stories</span>
+      <h2 class="title-lg">Real Students,<br><span class="gradient-text">Real Earnings</span></h2>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-4 fade-up">
+        <div class="testimonial-card">
+          <div class="quote-mark">"</div>
+          <p style="color:var(--text-muted);font-size:0.92rem;line-height:1.7;margin:0.75rem 0 1.25rem;">I earned ₹8,400 in my first month just by designing logos for local businesses. SkillMate was the push I needed to believe in my own skills.</p>
+          <div class="d-flex align-items-center gap-3">
+            <div class="avatar-sm avatar-placeholder" style="font-size:1rem;">P</div>
+            <div>
+              <div style="font-family:'Syne',sans-serif;font-weight:700;font-size:0.9rem;">Priya Sharma</div>
+              <div style="font-size:0.78rem;color:var(--text-muted);">MCA 2nd Year · GL Bajaj</div>
+            </div>
+            <div class="rating ms-auto"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 fade-up">
+        <div class="testimonial-card">
+          <div class="quote-mark">"</div>
+          <p style="color:var(--text-muted);font-size:0.92rem;line-height:1.7;margin:0.75rem 0 1.25rem;">The AI Mentor helped me write my first service proposal when I had no idea what to write. Got my first order within 3 days. This platform is genuinely student-first.</p>
+          <div class="d-flex align-items-center gap-3">
+            <div class="avatar-sm avatar-placeholder" style="font-size:1rem;">A</div>
+            <div>
+              <div style="font-family:'Syne',sans-serif;font-weight:700;font-size:0.9rem;">Arjun Verma</div>
+              <div style="font-size:0.78rem;color:var(--text-muted);">B.Tech CSE · AKTU</div>
+            </div>
+            <div class="rating ms-auto"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 fade-up">
+        <div class="testimonial-card">
+          <div class="quote-mark">"</div>
+          <p style="color:var(--text-muted);font-size:0.92rem;line-height:1.7;margin:0.75rem 0 1.25rem;">Found a coder through Collab and we together built a complete website for a client. Split ₹12,000 between us. The collaboration feature is something Fiverr can never offer!</p>
+          <div class="d-flex align-items-center gap-3">
+            <div class="avatar-sm avatar-placeholder" style="font-size:1rem;">R</div>
+            <div>
+              <div style="font-family:'Syne',sans-serif;font-weight:700;font-size:0.9rem;">Riya Mehta</div>
+              <div style="font-size:0.78rem;color:var(--text-muted);">BCA · Sharda University</div>
+            </div>
+            <div class="rating ms-auto"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── CTA ── -->
+<section class="section">
+  <div class="container">
+    <div class="fade-up" style="background:linear-gradient(135deg,rgba(108,99,255,0.15),rgba(255,107,107,0.1));border:1px solid rgba(108,99,255,0.25);border-radius:var(--radius-lg);padding:4rem 3rem;text-align:center;position:relative;overflow:hidden;">
+      <div class="orb" style="width:300px;height:300px;background:rgba(108,99,255,0.2);top:-100px;left:50%;transform:translateX(-50%);position:absolute;"></div>
+      <div style="position:relative;">
+        <div class="hero-eyebrow" style="margin:0 auto 1.5rem;display:inline-flex;">
+          <div class="pulse-dot"></div>
+          Only 15% Platform Fee
+        </div>
+        <h2 class="title-lg mb-3">Ready to Start Earning?</h2>
+        <p style="color:var(--text-muted);max-width:480px;margin:0 auto 2rem;">Join 12,000+ students who are already monetising their skills. It's free to join and takes less than 2 minutes.</p>
+        <div class="d-flex justify-content-center gap-3 flex-wrap">
+          <a href="login.html?tab=register" class="btn-primary-custom">
+            <i class="fas fa-user-graduate"></i> Join as Student
+          </a>
+          <a href="browse.html" class="btn-outline-custom">
+            <i class="fas fa-search"></i> Find Services
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── FOOTER ── -->
+<footer>
+  <div class="container">
+    <div class="row g-4 mb-4">
+      <div class="col-lg-4">
+        <div class="footer-brand mb-2">Skill<span style="color:var(--accent);">Mate</span></div>
+        <p style="color:var(--text-muted);font-size:0.88rem;max-width:280px;line-height:1.7;">India's college-exclusive skill marketplace. Turn your talent into pocket money — safe, verified, and student-first.</p>
+        <div class="d-flex gap-2 mt-3">
+          <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" class="social-icon"><i class="fab fa-github"></i></a>
+        </div>
+      </div>
+      <div class="col-6 col-lg-2">
+        <div class="footer-heading">Platform</div>
+        <a href="browse.html" class="footer-link">Browse Services</a>
+        <a href="collab.html" class="footer-link">Collab Feature</a>
+        <a href="ai-mentor.html" class="footer-link">AI Mentor</a>
+        <a href="login.html" class="footer-link">Join Now</a>
+      </div>
+      <div class="col-6 col-lg-2">
+        <div class="footer-heading">Categories</div>
+        <a href="browse.html?cat=webdev" class="footer-link">Web Dev</a>
+        <a href="browse.html?cat=design" class="footer-link">Design</a>
+        <a href="browse.html?cat=video" class="footer-link">Video Editing</a>
+        <a href="browse.html?cat=tutor" class="footer-link">Tutoring</a>
+      </div>
+      <div class="col-6 col-lg-2">
+        <div class="footer-heading">Support</div>
+        <a href="#" class="footer-link">Help Centre</a>
+        <a href="#" class="footer-link">Safety Policy</a>
+        <a href="#" class="footer-link">Dispute Resolution</a>
+        <a href="#" class="footer-link">Contact Us</a>
+      </div>
+      <div class="col-6 col-lg-2">
+        <div class="footer-heading">Company</div>
+        <a href="#" class="footer-link">About</a>
+        <a href="#" class="footer-link">Blog</a>
+        <a href="#" class="footer-link">Privacy Policy</a>
+        <a href="#" class="footer-link">Terms of Service</a>
+      </div>
+    </div>
+    <div class="divider"></div>
+    <div class="d-flex justify-content-between align-items-center flex-wrap gap-3" style="font-size:0.82rem;color:var(--text-dim);">
+      <div>© 2025 SkillMate. Made with ❤️ for Indian students.</div>
+      <div class="mono" style="font-size:0.78rem;">v1.0.0 · GL Bajaj MCA Project</div>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

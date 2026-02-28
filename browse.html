@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Browse Services – SkillMate</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg" id="mainNav">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">Skill<span>Mate</span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav mx-auto gap-1">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link active" href="browse.html">Browse Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="collab.html">Collab</a></li>
+        <li class="nav-item"><a class="nav-link" href="ai-mentor.html">AI Mentor</a></li>
+      </ul>
+      <div class="d-flex gap-2 align-items-center">
+        <a href="login.html" class="btn-outline-custom btn-sm-custom">Log In</a>
+        <a href="login.html?tab=register" class="btn-primary-custom btn-sm-custom">Join Free</a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- PAGE HEADER -->
+<div class="page-header">
+  <div class="container">
+    <h1 class="title-lg mb-2">Browse <span class="gradient-text">Services</span></h1>
+    <p style="color:var(--text-muted);">Discover 8,500+ services from verified college students across India</p>
+    <div class="mt-4 search-wrap" style="max-width:560px;">
+      <i class="fas fa-search search-icon"></i>
+      <input type="text" id="serviceSearch" class="form-control form-dark" placeholder='Try "logo design", "website", "video editing"...'>
+    </div>
+  </div>
+</div>
+
+<!-- CATEGORY PILLS -->
+<div style="background:var(--surface);border-bottom:1px solid var(--border);padding:1rem 0;overflow-x:auto;">
+  <div class="container">
+    <div class="d-flex gap-2 cat-pills-wrap" style="flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;">
+      <a class="cat-pill active" data-filter="all" href="#">All</a>
+      <a class="cat-pill" data-filter="webdev" href="#">💻 Web Dev</a>
+      <a class="cat-pill" data-filter="design" href="#">🎨 Design</a>
+      <a class="cat-pill" data-filter="video" href="#">🎬 Video Editing</a>
+      <a class="cat-pill" data-filter="writing" href="#">✍️ Content Writing</a>
+      <a class="cat-pill" data-filter="tutor" href="#">📚 Tutoring</a>
+      <a class="cat-pill" data-filter="music" href="#">🎵 Music</a>
+      <a class="cat-pill" data-filter="it" href="#">🔧 IT Support</a>
+      <a class="cat-pill" data-filter="fashion" href="#">👗 Fashion</a>
+    </div>
+  </div>
+</div>
+
+<div class="container section-sm">
+  <div class="row g-4">
+    <!-- SIDEBAR FILTERS -->
+    <div class="col-lg-3">
+      <div class="sidebar">
+        <div class="sidebar-card">
+          <h6 style="font-family:'Syne',sans-serif;font-weight:700;margin-bottom:1rem;">Price Range (₹)</h6>
+          <div class="d-flex gap-2 mb-2">
+            <input type="number" class="form-control form-dark" placeholder="Min" style="width:50%;">
+            <input type="number" class="form-control form-dark" placeholder="Max" style="width:50%;">
+          </div>
+          <input type="range" min="0" max="10000" value="5000" style="width:100%;accent-color:var(--accent);">
+          <div class="d-flex justify-content-between" style="font-size:0.78rem;color:var(--text-dim);">
+            <span>₹0</span><span>₹10,000</span>
+          </div>
+        </div>
+
+        <div class="sidebar-card">
+          <h6 style="font-family:'Syne',sans-serif;font-weight:700;margin-bottom:1rem;">Delivery Time</h6>
+          <div class="d-flex flex-column gap-2">
+            <label style="display:flex;align-items:center;gap:0.6rem;cursor:pointer;font-size:0.88rem;">
+              <input type="radio" name="delivery" style="accent-color:var(--accent);"> Express (1–2 days)
+            </label>
+            <label style="display:flex;align-items:center;gap:0.6rem;cursor:pointer;font-size:0.88rem;">
+              <input type="radio" name="delivery" style="accent-color:var(--accent);" checked> Up to 3 days
+            </label>
+            <label style="display:flex;align-items:center;gap:0.6rem;cursor:pointer;font-size:0.88rem;">
+              <input type="radio" name="delivery" style="accent-color:var(--accent);"> Up to 7 days
+            </label>
+            <label style="display:flex;align-items:center;gap:0.6rem;cursor:pointer;font-size:0.88rem;">
+              <input type="radio" name="delivery" style="accent-color:var(--accent);"> Any time
+            </label>
+          </div>
+        </div>
+
+        <div class="sidebar-card">
+          <h6 style="font-family:'Syne',sans-serif;font-weight:700;margin-bottom:1rem;">Minimum Rating</h6>
+          <div class="d-flex flex-column gap-2">
+            <label style="display:flex;align-items:center;gap:0.6rem;cursor:pointer;font-size:0.88rem;">
+              <input type="radio" name="rating" style="accent-color:var(--accent);"> <span style="color:var(--accent-3);">★★★★★</span> 5.0
+            </label>
+            <label style="display:flex;align-items:center;gap:0.6rem;cursor:pointer;font-size:0.88rem;">
+              <input type="radio" name="rating" style="accent-color:var(--accent);" checked> <span style="color:var(--accent-3);">★★★★☆</span> 4.0+
+            </label>
+            <label style="display:flex;align-items:center;gap:0.6rem;cursor:pointer;font-size:0.88rem;">
+              <input type="radio" name="rating" style="accent-color:var(--accent);"> <span style="color:var(--accent-3);">★★★☆☆</span> 3.0+
+            </label>
+            <label style="display:flex;align-items:center;gap:0.6rem;cursor:pointer;font-size:0.88sem;">
+              <input type="radio" name="rating" style="accent-color:var(--accent);"> Any rating
+            </label>
+          </div>
+        </div>
+
+        <div class="sidebar-card">
+          <h6 style="font-family:'Syne',sans-serif;font-weight:700;margin-bottom:1rem;">College</h6>
+          <input type="text" class="form-control form-dark mb-2" placeholder="Search college...">
+          <div class="d-flex flex-column gap-2" style="max-height:150px;overflow-y:auto;">
+            <label style="display:flex;align-items:center;gap:0.6rem;cursor:pointer;font-size:0.85rem;">
+              <input type="checkbox" style="accent-color:var(--accent);"> GL Bajaj (420)
+            </label>
+            <label style="display:flex;align-items:center;gap:0.6rem;cursor:pointer;font-size:0.85rem;">
+              <input type="checkbox" style="accent-color:var(--accent);"> Sharda Univ. (310)
+            </label>
+            <label style="display:flex;align-items:center;gap:0.6rem;cursor:pointer;font-size:0.85rem;">
+              <input type="checkbox" style="accent-color:var(--accent);"> Amity (280)
+            </label>
+            <label style="display:flex;align-items:center;gap:0.6rem;cursor:pointer;font-size:0.85rem;">
+              <input type="checkbox" style="accent-color:var(--accent);"> Bennett (190)
+            </label>
+          </div>
+        </div>
+        <button class="btn-primary-custom w-100 justify-content-center" style="border:none;" onclick="showToast('Filters applied!')">Apply Filters</button>
+      </div>
+    </div>
+
+    <!-- GRID -->
+    <div class="col-lg-9">
+      <!-- Sort bar -->
+      <div class="d-flex justify-content-between align-items-center mb-4 flex-wrap gap-3">
+        <div style="font-size:0.88rem;color:var(--text-muted);">Showing <strong style="color:var(--text);">8,492</strong> services</div>
+        <select class="form-select form-dark" style="width:auto;">
+          <option>Best Match</option>
+          <option>Top Rated</option>
+          <option>Newest</option>
+          <option>Price: Low to High</option>
+          <option>Price: High to Low</option>
+        </select>
+      </div>
+
+      <div class="row g-4" id="serviceGrid">
+        <!-- Services will be rendered from JS data array below -->
+      </div>
+
+      <!-- Pagination -->
+      <div class="d-flex justify-content-center mt-5">
+        <div class="d-flex gap-2">
+          <button class="btn-outline-custom btn-sm-custom"><i class="fas fa-chevron-left"></i></button>
+          <button class="btn-primary-custom btn-sm-custom">1</button>
+          <button class="btn-outline-custom btn-sm-custom">2</button>
+          <button class="btn-outline-custom btn-sm-custom">3</button>
+          <button class="btn-outline-custom btn-sm-custom">...</button>
+          <button class="btn-outline-custom btn-sm-custom">12</button>
+          <button class="btn-outline-custom btn-sm-custom"><i class="fas fa-chevron-right"></i></button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container text-center" style="color:var(--text-dim);font-size:0.84rem;">
+    <a href="index.html" style="font-family:'Syne',sans-serif;font-weight:800;font-size:1.2rem;color:var(--text);text-decoration:none;">Skill<span style="color:var(--accent);">Mate</span></a>
+    <div class="mt-2">© 2025 SkillMate · Made for Indian Students</div>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+<script>
+const SERVICES = [
+  { emoji:'🎨', title:'Professional logo design for your brand or startup', seller:'Priya S.', college:'GL Bajaj', rating:4.9, reviews:27, price:'₹499', delivery:'3 days', cat:'design' },
+  { emoji:'💻', title:'Responsive website using PHP, MySQL and Bootstrap', seller:'Arjun V.', college:'AKTU', rating:5.0, reviews:14, price:'₹1,500', delivery:'5 days', cat:'webdev' },
+  { emoji:'🎬', title:'Instagram reels / YouTube Shorts editing with trending transitions', seller:'Riya M.', college:'Sharda', rating:4.8, reviews:41, price:'₹350', delivery:'2 days', cat:'video' },
+  { emoji:'📚', title:'DSA tutoring for placement preparation — LeetCode practice', seller:'Karan T.', college:'Amity', rating:4.9, reviews:56, price:'₹200/hr', delivery:'Flexible', cat:'tutor' },
+  { emoji:'✍️', title:'SEO blog articles and product descriptions in English', seller:'Neha G.', college:'Bennett', rating:4.7, reviews:33, price:'₹150', delivery:'1 day', cat:'writing' },
+  { emoji:'🎵', title:'Background music composition for videos and podcasts', seller:'Dev K.', college:'GL Bajaj', rating:4.8, reviews:19, price:'₹800', delivery:'4 days', cat:'music' },
+  { emoji:'🔧', title:'Fix your PC, laptop, OS issues and install software remotely', seller:'Sahil P.', college:'AKTU', rating:4.6, reviews:22, price:'₹299', delivery:'1 day', cat:'it' },
+  { emoji:'👗', title:'Custom fashion illustration and outfit mood boards for brands', seller:'Aisha R.', college:'Sharda', rating:4.9, reviews:11, price:'₹600', delivery:'3 days', cat:'fashion' },
+  { emoji:'🎨', title:'UI/UX wireframes and Figma designs for mobile apps', seller:'Pooja S.', college:'GL Bajaj', rating:5.0, reviews:8, price:'₹1,200', delivery:'4 days', cat:'design' },
+  { emoji:'💻', title:'React.js frontend components and single-page applications', seller:'Raj M.', college:'Bennett', rating:4.8, reviews:17, price:'₹2,000', delivery:'7 days', cat:'webdev' },
+  { emoji:'📚', title:'Physics and Maths tuition for Class 11, 12, JEE aspirants', seller:'Sneha K.', college:'Amity', rating:4.9, reviews:38, price:'₹150/hr', delivery:'Flexible', cat:'tutor' },
+  { emoji:'🎬', title:'YouTube thumbnail design + channel art branding pack', seller:'Mohit D.', college:'AKTU', rating:4.7, reviews:29, price:'₹299', delivery:'2 days', cat:'design' },
+];
+
+function renderServices(data) {
+  const grid = document.getElementById('serviceGrid');
+  grid.innerHTML = data.map(s => `
+    <div class="col-sm-6 col-xl-4" data-searchable data-category="${s.cat}">
+      <a href="service-detail.html" class="service-card">
+        <div class="service-card-img">${s.emoji}</div>
+        <div class="service-card-body">
+          <div class="service-card-seller">
+            <div class="avatar-xs avatar-placeholder" style="font-size:0.65rem;width:24px;height:24px;">${s.seller[0]}</div>
+            <span style="font-size:0.78rem;color:var(--text-muted);">${s.seller} · ${s.college}</span>
+            <span class="badge-custom badge-green ms-auto" style="font-size:0.68rem;padding:0.18rem 0.5rem;">✓</span>
+          </div>
+          <div class="service-card-title">${s.title}</div>
+          <div class="rating"><i class="fas fa-star"></i> ${s.rating} <span style="color:var(--text-dim)">(${s.reviews})</span>
+            <span style="margin-left:auto;font-size:0.76rem;color:var(--text-dim);"><i class="fas fa-clock"></i> ${s.delivery}</span>
+          </div>
+          <div class="price-line">
+            <span style="font-size:0.76rem;color:var(--text-muted);">Starting at</span>
+            <span class="price">${s.price}</span>
+          </div>
+        </div>
+      </a>
+    </div>
+  `).join('');
+}
+
+renderServices(SERVICES);
+
+// Category filter
+document.querySelectorAll('.cat-pill').forEach(pill => {
+  pill.addEventListener('click', (e) => {
+    e.preventDefault();
+    document.querySelectorAll('.cat-pill').forEach(p => p.classList.remove('active'));
+    pill.classList.add('active');
+    const filter = pill.dataset.filter;
+    const filtered = filter === 'all' ? SERVICES : SERVICES.filter(s => s.cat === filter);
+    renderServices(filtered);
+  });
+});
+
+// Search
+document.getElementById('serviceSearch').addEventListener('input', function() {
+  const q = this.value.toLowerCase();
+  const filtered = SERVICES.filter(s => s.title.toLowerCase().includes(q) || s.cat.includes(q));
+  renderServices(filtered);
+});
+</script>
+</body>
+</html>
